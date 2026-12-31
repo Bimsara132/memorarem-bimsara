@@ -66,6 +66,8 @@ This repository contains the **open reference UI** (HTML/CSS templates, Learning
 >
 > Open **http://localhost:8080/** → Learning Hub catalog.
 
+![memorare LMS — Learning Hub with featured courses, course composer, and campus agents](.github/assets/memorare-lms-dashboard.jpg)
+
 ---
 
 ## Platform

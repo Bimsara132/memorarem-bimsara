@@ -14,11 +14,17 @@
     <img src="https://img.shields.io/badge/website-memorare.ai-blue?style=flat-square" alt="Website" />
   </a>
   <a href="https://lms.memorare.ai/#pricing" target="_blank">
-    <img src="https://img.shields.io/badge/pricing-view-blue?style=flat-square" alt="Pricing" />
+    <img src="https://img.shields.io/badge/Pricing%20%26%20plans-view-2563eb?style=flat-square" alt="Pricing and plans" />
   </a>
 </p>
 
 <h1 align="center">AI-Native LMS and Agentic System</h1>
+
+<p align="center">
+  <a href="https://lms.memorare.ai/"><img src="https://img.shields.io/badge/Explore%20Our%20Platform-lms.memorare.ai-2ea44f?style=for-the-badge" alt="Explore Our Platform" /></a>
+  &nbsp;
+  <a href="https://lms.memorare.ai/#pricing"><img src="https://img.shields.io/badge/Pricing%20%26%20plans-Free%20%7C%20Subscribe%20%7C%20Credits-2563eb?style=for-the-badge" alt="Pricing and plans" /></a>
+</p>
 
 > All-in-one in the new ed platform of the future. Secure, coordinated agents and apps for course creation, assessment, teaching, learning, and all kinds of operations.
 
@@ -54,11 +60,11 @@ Instead of agents that only know the public internet, memorare ai keeps **chat s
 - **💬 Chat & Tools:** Course-grounded chat, tools hub, and customize flows without leaving the platform.
 - **📊 Analytics:** Learner analytics, agent analytics, mentors, engagement, and operational reports.
 - **👤 Profiles & paths:** Skills, credentials, pathways, and programs for learners and instructors.
-- **💳 Billing:** Subscriptions, credits, and usage on [lms.memorare.ai](https://lms.memorare.ai/#pricing).
+- **💳 Billing:** Subscriptions, credits, and usage — see **[Pricing & plans](https://lms.memorare.ai/#pricing)**.
 
 memorare ai runs on **[Memorare Auth](https://auth.memorare.ai)** (Google and email) and connects to the broader **[memorare.ai](https://memorare.ai/)** ecosystem — Team, Twin, Ed, CRM, Open Canvas, and more.
 
-Learn more on **[memorare.ai](https://memorare.ai/)** and **[Explore Our Platform](https://lms.memorare.ai/)**.
+Learn more on **[memorare.ai](https://memorare.ai/)**, **[Explore Our Platform](https://lms.memorare.ai/)**, and **[Pricing & plans](https://lms.memorare.ai/#pricing)**.
 
 ---
 
@@ -112,6 +118,22 @@ npm run desktop:package:test   # macOS DMG (~6 MB)
 
 ---
 
+## 💳 Pricing & plans
+
+Start building with **memorare ai** — **Free**, **Subscription**, and **credit packs** on the live platform.
+
+<p align="center">
+  <a href="https://lms.memorare.ai/#pricing"><strong>Pricing &amp; plans</strong></a><br />
+  <sub><a href="https://lms.memorare.ai/#pricing">lms.memorare.ai/#pricing</a></sub>
+</p>
+
+<p align="center">
+  <a href="https://lms.memorare.ai/"><img src="https://img.shields.io/badge/Try%20for%20free-lms.memorare.ai-2ea44f?style=flat-square" alt="Try for free" /></a>
+  <a href="https://lms.memorare.ai/#pricing"><img src="https://img.shields.io/badge/Subscription-from%20%249.95%2Fmo-2563eb?style=flat-square" alt="Subscription from $9.95 per month" /></a>
+</p>
+
+---
+
 ## 🏢 Enterprise
 
 Own the entire platform
@@ -121,7 +143,10 @@ Own the entire platform
 - Run any LLM
 - Start with a pilot, then scale up into your system
 
-[Contact us](https://memorare.ai/contact) · [Pricing](https://lms.memorare.ai/#pricing)
+<p align="center">
+  <a href="https://memorare.ai/contact"><img src="https://img.shields.io/badge/Enterprise-contact%20sales-111827?style=flat-square" alt="Contact sales" /></a>
+  <a href="https://lms.memorare.ai/#pricing"><img src="https://img.shields.io/badge/All%20plans-pricing%20%26%20plans-2563eb?style=flat-square" alt="All plans pricing" /></a>
+</p>
 
 ---
 
@@ -138,5 +163,6 @@ Questions about pilots, enterprise, or partnerships — **[Contact](https://memo
   <a href="https://lms.memorare.ai/">About</a> ·
   <a href="https://memorare.ai/contact">Contact</a><br /><br />
   <a href="https://lms.memorare.ai/">Explore Our Platform</a> ·
+  <a href="https://lms.memorare.ai/#pricing">Pricing &amp; plans</a> ·
   <a href="#readme-top">Back to top ↑</a>
 </p>

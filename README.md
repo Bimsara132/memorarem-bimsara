@@ -1,14 +1,14 @@
 <a name="readme-top"></a>
 
 <h2 align="center">
-  <a href="https://lms.memorare.ai/">
+  <a href="https://memorare.ai/">
     <img width="50%" src="images/memorare-logo-wordmark.png" alt="memorare ai" />
   </a>
 </h2>
 
 <p align="center">
-  <a href="https://lms.memorare.ai/" target="_blank">
-    <img src="https://img.shields.io/badge/platform-lms.memorare.ai-38A1E5?style=flat-square" alt="Platform" />
+  <a href="https://memorare.ai/" target="_blank">
+    <img src="https://img.shields.io/badge/platform-memorare.ai-38A1E5?style=flat-square" alt="Platform" />
   </a>
   <a href="https://memorare.ai/" target="_blank">
     <img src="https://img.shields.io/badge/website-memorare.ai-4F8DF8?style=flat-square" alt="Website" />
@@ -16,7 +16,7 @@
   <a href="https://memorare.ai/#pricing" target="_blank">
     <img src="https://img.shields.io/badge/Pricing%20%26%20plans-view-6D8BFF?style=flat-square" alt="Pricing and plans" />
   </a>
-  <a href="https://lms.memorare.ai/download" target="_blank">
+  <a href="https://memorare.ai/download" target="_blank">
     <img src="https://img.shields.io/badge/Desktop%20app-download-38A1E5?style=flat-square" alt="Desktop app download" />
   </a>
 </p>
@@ -24,14 +24,14 @@
 <h1 align="center">AI-Native LMS and Agentic System</h1>
 
 <p align="center">
-  <a href="https://lms.memorare.ai/" style="display:inline-block;margin:4px 6px;padding:13px 22px;border-radius:10px;color:#3b82f6;font-weight:600;font-size:15px;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(180deg,#ffffff 0%,#eef4ff 100%);border:1px solid #dce8ff;">Explore Our Platform</a>
+  <a href="https://memorare.ai/" style="display:inline-block;margin:4px 6px;padding:13px 22px;border-radius:10px;color:#3b82f6;font-weight:600;font-size:15px;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(180deg,#ffffff 0%,#eef4ff 100%);border:1px solid #dce8ff;">Explore Our Platform</a>
   <a href="https://memorare.ai/#pricing" style="display:inline-block;margin:4px 6px;padding:13px 22px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);">Pricing &amp; plans</a>
-  <a href="https://lms.memorare.ai/download" style="display:inline-block;margin:4px 6px;padding:13px 22px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);">Download desktop app</a>
+  <a href="https://memorare.ai/download" style="display:inline-block;margin:4px 6px;padding:13px 22px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);">Download desktop app</a>
 </p>
 
 > All-in-one in the new ed platform of the future. Secure, coordinated agents and apps for course creation, assessment, teaching, learning, and all kinds of operations.
 
-**[memorare ai](https://lms.memorare.ai/)** is the campus platform from **[memorare.ai](https://memorare.ai/)** — one workspace where instructors author and operate courses, learners progress through paths, and **agents stay grounded in course materials** instead of generic public knowledge.
+**[memorare ai](https://memorare.ai/)** is the campus platform from **[memorare.ai](https://memorare.ai/)** — one workspace where instructors author and operate courses, learners progress through paths, and **agents stay grounded in course materials** instead of generic public knowledge.
 
 Beyond traditional LMS modules, memorare ai coordinates **Chat**, **Agents**, and **Tools** inside the same sign-in and the same data model faculty and learners already use.
 
@@ -39,7 +39,7 @@ Beyond traditional LMS modules, memorare ai coordinates **Chat**, **Agents**, an
 > [!TIP]
 > Try it in the browser — no install required:
 > ```
-> open https://lms.memorare.ai/
+> open https://memorare.ai/
 > ```
 
 ![memorare ai — Learning Hub with featured courses, course composer, and campus agents](.github/assets/memorare-lms-dashboard.png)
@@ -64,11 +64,11 @@ Instead of agents that only know the public internet, memorare ai keeps **chat s
 - **📊 Analytics:** Learner analytics, agent analytics, mentors, engagement, and operational reports.
 - **👤 Profiles & paths:** Skills, credentials, pathways, and programs for learners and instructors.
 - **💳 Billing:** Subscriptions, credits, and usage — see **[Pricing & plans](https://memorare.ai/#pricing)**.
-- **🖥️ Desktop app:** Lightweight macOS app (~6 MB) — same LMS as the browser. **[Download](https://lms.memorare.ai/download)**.
+- **🖥️ Desktop app:** Lightweight macOS app (~6 MB) — same LMS as the browser. **[Download](https://memorare.ai/download)**.
 
 memorare ai runs on **[Memorare Auth](https://auth.memorare.ai)** (Google and email) and connects to the broader **[memorare.ai](https://memorare.ai/)** ecosystem — Team, Twin, Ed, CRM, Open Canvas, and more.
 
-Learn more on **[memorare.ai](https://memorare.ai/)**, **[Explore Our Platform](https://lms.memorare.ai/)**, and **[Pricing & plans](https://memorare.ai/#pricing)**.
+Learn more on **[memorare.ai](https://memorare.ai/)**, **[Explore Our Platform](https://memorare.ai/)**, and **[Pricing & plans](https://memorare.ai/#pricing)**.
 
 ---
 
@@ -78,11 +78,11 @@ Learn more on **[memorare.ai](https://memorare.ai/)**, **[Explore Our Platform](
   <img src="images/memorareailogo.png" alt="memorare ai" width="35%" />
 </p>
 
-Campus data and access need a single, trusted front door. memorare ai uses **Memorare Auth** for SSO, with production OAuth on **https://lms.memorare.ai** so sign-in, agents, and billing share one session model.
+Campus data and access need a single, trusted front door. memorare ai uses **Memorare Auth** for SSO, with production OAuth on **https://memorare.ai** so sign-in, agents, and billing share one session model.
 
 Instructor and learner experiences use **role-aware** navigation; optional **learner portal** hostnames support split learner-facing deployments while keeping the same agent and course logic on the backend.
 
-You control where the app runs: **hosted SaaS** at lms.memorare.ai, **self-hosted** Next.js behind your reverse proxy, or **enterprise** on-premise and air-gapped pilots.
+You control where the app runs: **hosted SaaS** at memorare.ai, **self-hosted** Next.js behind your reverse proxy, or **enterprise** on-premise and air-gapped pilots.
 
 ---
 
@@ -90,16 +90,16 @@ You control where the app runs: **hosted SaaS** at lms.memorare.ai, **self-hoste
 
 The same platform and permissions apply whether you open a browser or the macOS app.
 
-- **Web** — Full memorare ai at [lms.memorare.ai](https://lms.memorare.ai/): courses, agents, analytics, and billing.
+- **Web** — Full memorare ai at [memorare.ai](https://memorare.ai/): courses, agents, analytics, and billing.
 - **Learner portal** — Optional learner-facing host for your deployment.
 
 ### Memorare Desktop (macOS)
 
-Install memorare ai as a **desktop app** — the same LMS you use in the browser, in a focused window. The app loads **https://lms.memorare.ai** (internet required; not a fully offline bundle).
+Install memorare ai as a **desktop app** — the same LMS you use in the browser, in a focused window. The app loads **https://memorare.ai** (internet required; not a fully offline bundle).
 
 | | |
 |---|---|
-| **Download** | **[lms.memorare.ai/download](https://lms.memorare.ai/download)** |
+| **Download** | **[memorare.ai/download](https://memorare.ai/download)** |
 | **Requires** | macOS 11 or newer |
 | **Install** | Open the DMG → drag **Memorare LMS** into **Applications** → eject the DMG |
 
@@ -109,22 +109,22 @@ Install memorare ai as a **desktop app** — the same LMS you use in the browser
 
 ## 🚀 Deployment modes
 
-> Production today is **[lms.memorare.ai](https://lms.memorare.ai/)** (hosted). Self-hosted and enterprise options use the Next.js application with PM2/Caddy or your own stack — see `docs/deployment-self-hosted.md` in the application repository.
+> Production today is **[memorare.ai](https://memorare.ai/)** (hosted). Self-hosted and enterprise options use the Next.js application with PM2/Caddy or your own stack — see `docs/deployment-self-hosted.md` in the application repository.
 
 memorare ai supports two common paths:
 
 #### Hosted memorare ai
 
-The full product on **lms.memorare.ai** — recommended for teams that want to start immediately. Includes course workspace, agents, analytics, subscriptions, and credits without operating your own servers.
+The full product on **memorare.ai** — recommended for teams that want to start immediately. Includes course workspace, agents, analytics, subscriptions, and credits without operating your own servers.
 
 #### Self-hosted
 
 Run the Next.js app on your infrastructure (see `docs/deployment-self-hosted.md` in the application repo).
 
-For the **macOS desktop app**, use the hosted download page — **[lms.memorare.ai/download](https://lms.memorare.ai/download)** — not a large embedded offline bundle.
+For the **macOS desktop app**, use the hosted download page — **[memorare.ai/download](https://memorare.ai/download)** — not a large embedded offline bundle.
 
 > [!TIP]  
-> **To try memorare ai for free without deploying, visit [lms.memorare.ai](https://lms.memorare.ai/)** — full access in test mode on the Free tier.
+> **To try memorare ai for free without deploying, visit [memorare.ai](https://memorare.ai/)** — full access in test mode on the Free tier.
 
 ---
 
@@ -172,7 +172,7 @@ For the **macOS desktop app**, use the hosted download page — **[lms.memorare.
     </tr>
     <tr style="background:#f5f8ff;">
       <td align="center" style="border:1px solid #e5e7eb; padding:16px 12px;">
-        <a href="https://lms.memorare.ai/" style="display:block;width:88%;max-width:190px;margin:0 auto;padding:13px 12px;border-radius:10px;color:#3b82f6;font-weight:600;font-size:15px;line-height:1;text-align:center;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;box-sizing:border-box;background:linear-gradient(180deg,#ffffff 0%,#eef4ff 100%);border:1px solid #dce8ff;">Try for free</a>
+        <a href="https://memorare.ai/" style="display:block;width:88%;max-width:190px;margin:0 auto;padding:13px 12px;border-radius:10px;color:#3b82f6;font-weight:600;font-size:15px;line-height:1;text-align:center;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;box-sizing:border-box;background:linear-gradient(180deg,#ffffff 0%,#eef4ff 100%);border:1px solid #dce8ff;">Try for free</a>
       </td>
       <td align="center" style="border:1px solid #e5e7eb; padding:16px 12px;">
         <a href="https://memorare.ai/#pricing" style="display:block;width:88%;max-width:190px;margin:0 auto;padding:13px 12px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;line-height:1;text-align:center;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;box-sizing:border-box;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);border:0;">Upgrade plan</a>
@@ -201,12 +201,12 @@ Questions about pilots, enterprise, or partnerships — **[Contact](https://memo
 
 <p align="center">
   © 2026 <a href="https://memorare.ai/">memorare.ai</a> — 845 Third Avenue, 6th Fl, New York, NY 10022 — Made in U.S.A.<br />
-  <a href="https://lms.memorare.ai/">Terms of Use</a> ·
-  <a href="https://lms.memorare.ai/">Privacy Policy</a> ·
-  <a href="https://lms.memorare.ai/">About</a> ·
+  <a href="https://memorare.ai/">Terms of Use</a> ·
+  <a href="https://memorare.ai/">Privacy Policy</a> ·
+  <a href="https://memorare.ai/">About</a> ·
   <a href="https://memorare.ai/contact">Contact</a><br /><br />
-  <a href="https://lms.memorare.ai/">Explore Our Platform</a> ·
-  <a href="https://lms.memorare.ai/download">Desktop app</a> ·
+  <a href="https://memorare.ai/">Explore Our Platform</a> ·
+  <a href="https://memorare.ai/download">Desktop app</a> ·
   <a href="https://memorare.ai/#pricing">Pricing &amp; plans</a> ·
   <a href="#readme-top">Back to top ↑</a>
 </p>

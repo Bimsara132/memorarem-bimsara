@@ -120,63 +120,66 @@ npm run desktop:package:test   # macOS DMG (~6 MB)
 
 ## 💳 Pricing & plans
 
-<p align="center">
-  <strong>Start building with memorare ai</strong><br />
-  <a href="https://lms.memorare.ai/#pricing">lms.memorare.ai/#pricing</a>
+<p align="center" style="color:#616a76;">
+  <strong style="color:#0058cc;">Start building with memorare ai</strong><br />
+  <a href="https://lms.memorare.ai/#pricing" style="color:#0058cc;">lms.memorare.ai/#pricing</a>
 </p>
 
-<table align="center">
-  <tr>
-    <th align="center" width="25%">Free</th>
-    <th align="center" width="25%">Subscription</th>
-    <th align="center" width="25%">Buy credits</th>
-    <th align="center" width="25%">Enterprise</th>
-  </tr>
-  <tr>
-    <td align="center" valign="top">
-      <p><em>Get started and explore the platform.</em></p>
-      <p>Full access in test mode</p>
-      <p>
-        <a href="https://lms.memorare.ai/"><img src="https://img.shields.io/badge/Try%20for%20free-2ea44f?style=flat-square" alt="Try for free" /></a>
-      </p>
-    </td>
-    <td align="center" valign="top">
-      <p><em>Build more every month with recurring tokens.</em></p>
-      <p><strong>$9.95 USD / month</strong></p>
-      <p>50 users · 1 GB storage<br />300,000 tokens / month<br />Cancel anytime</p>
-      <p>
-        <a href="https://lms.memorare.ai/#pricing"><img src="https://img.shields.io/badge/Start%20plan-2563eb?style=flat-square" alt="Start plan" /></a>
-      </p>
-    </td>
-    <td align="center" valign="top">
-      <p><em>Top up when you need more capacity.</em></p>
-      <p>
-        <strong>$5</strong> trying it out<br />
-        <strong>$20</strong> recommended<br />
-        <strong>$100</strong> best value<br />
-        Custom amount
-      </p>
-      <p>
-        <a href="https://lms.memorare.ai/#pricing"><img src="https://img.shields.io/badge/Buy%20credits-2563eb?style=flat-square" alt="Buy credits" /></a>
-      </p>
-    </td>
-    <td align="center" valign="top">
-      <p><strong>Own the entire platform</strong></p>
-      <p align="left">
-        · Full source under a perpetual license<br />
-        · Deploy on-premise, in your cloud, or air-gapped<br />
-        · Run any LLM<br />
-        · Start with a pilot, then scale campus-wide
-      </p>
-      <p>
-        <a href="https://memorare.ai/contact"><img src="https://img.shields.io/badge/Contact%20sales-111827?style=flat-square" alt="Contact sales" /></a>
-      </p>
-    </td>
-  </tr>
+<table align="center" cellpadding="14" cellspacing="0" style="border-collapse:collapse; max-width:980px; width:100%;">
+  <thead>
+    <tr style="background:#f6f8fe;">
+      <th align="center" width="25%" style="border:1px solid #e5e7eb; color:#0058cc; padding:12px;">Free</th>
+      <th align="center" width="25%" style="border:1px solid #e5e7eb; color:#0058cc; padding:12px;">Subscription</th>
+      <th align="center" width="25%" style="border:1px solid #e5e7eb; color:#0058cc; padding:12px;">Buy credits</th>
+      <th align="center" width="25%" style="border:1px solid #e5e7eb; color:#0058cc; padding:12px;">Enterprise</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr style="background:#ffffff; color:#616a76;">
+      <td align="center" valign="top" style="border:1px solid #e5e7eb;">
+        <p><em>Get started and explore the platform.</em></p>
+        <p>Full access in test mode</p>
+      </td>
+      <td align="center" valign="top" style="border:1px solid #e5e7eb;">
+        <p><em>Build more every month with recurring tokens.</em></p>
+        <p><strong style="color:#0058cc;">$9.95 USD / month</strong></p>
+        <p>50 users · 1 GB storage<br />300,000 tokens / month<br />Cancel anytime</p>
+      </td>
+      <td align="center" valign="top" style="border:1px solid #e5e7eb;">
+        <p><em>Top up when you need more capacity.</em></p>
+        <p><strong style="color:#0058cc;">$5</strong> trying it out<br />
+        <strong style="color:#0058cc;">$20</strong> recommended<br />
+        <strong style="color:#0058cc;">$100</strong> best value<br />
+        Custom amount</p>
+      </td>
+      <td align="center" valign="top" style="border:1px solid #e5e7eb;">
+        <p><em>Own the entire platform</em></p>
+        <p>Full source under a perpetual license<br />
+        Deploy on-premise, in your cloud, or air-gapped<br />
+        Run any LLM<br />
+        Start with a pilot, then scale up into your system</p>
+      </td>
+    </tr>
+    <tr style="background:#f5f8ff;">
+      <td align="center" style="border:1px solid #e5e7eb; padding:14px;">
+        <a href="https://lms.memorare.ai/"><img src="https://img.shields.io/badge/Try%20for%20free-ffffff?style=flat-square&labelColor=10b981" alt="Try for free" /></a>
+      </td>
+      <td align="center" style="border:1px solid #e5e7eb; padding:14px;">
+        <a href="https://lms.memorare.ai/#pricing"><img src="https://img.shields.io/badge/Start%20plan-ffffff?style=flat-square&labelColor=0058cc" alt="Start plan" /></a>
+      </td>
+      <td align="center" style="border:1px solid #e5e7eb; padding:14px;">
+        <a href="https://lms.memorare.ai/#pricing"><img src="https://img.shields.io/badge/Buy%20credits-ffffff?style=flat-square&labelColor=0058cc" alt="Buy credits" /></a>
+      </td>
+      <td align="center" style="border:1px solid #e5e7eb; padding:14px;">
+        <a href="https://memorare.ai/contact"><img src="https://img.shields.io/badge/Contact%20sales-ffffff?style=flat-square&labelColor=1f1f20" alt="Contact sales" /></a>
+      </td>
+    </tr>
+  </tbody>
 </table>
 
 <p align="center">
-  <a href="https://lms.memorare.ai/#pricing"><img src="https://img.shields.io/badge/View%20all%20pricing%20on%20platform-lms.memorare.ai%2F%23pricing-2563eb?style=for-the-badge" alt="View all pricing on platform" /></a>
+  <a href="https://lms.memorare.ai/#pricing"><img src="https://img.shields.io/badge/View%20all%20pricing%20on%20platform-ffffff?style=for-the-badge&labelColor=0058cc" alt="View all pricing on platform" /></a>
+  <a href="https://lms.memorare.ai/#pricing"><img src="https://img.shields.io/badge/lms.memorare.ai-ffffff?style=for-the-badge&labelColor=38A1E5" alt="lms.memorare.ai pricing" /></a>
 </p>
 
 ---

@@ -19,106 +19,110 @@
 </p>
 
 <p align="center">
-  <a href="#how-it-works">How it works</a>
+  <a href="#overview">Overview</a>
   ·
-  <a href="#features">Features</a>
+  <a href="#whats-included">What's included</a>
+  ·
+  <a href="#features">Full features</a>
   ·
   <a href="#pricing">Pricing</a>
   ·
   <a href="#access">Web &amp; desktop</a>
   ·
-  <a href="#deployment">Deployment</a>
-  ·
   <a href="#faq">FAQ</a>
 </p>
 
-# memorare ai — AI-native learning and campus agents
+# AI-Native LMS and Agentic System
 
-> “Course creation, teaching, and assessment — with coordinated agents that know your materials, not just the public internet.”
+All-in-one in the new ed platform of the future. Secure, coordinated agents and apps for course creation, assessment, teaching, learning, and all kinds of operations.
 
-**[memorare ai](https://lms.memorare.ai/)** is an all-in-one education platform from **[memorare.ai](https://memorare.ai/)**: catalogs and authoring for instructors, learning and analytics for learners, and **agentic tools inside courses** on one campus workspace.
-
-Sign-in uses **[Memorare Auth](https://auth.memorare.ai)** (Google and email). The live platform is at **[lms.memorare.ai](https://lms.memorare.ai/)**; the macOS app is a lightweight native shell around that URL.
+**[memorare ai](https://lms.memorare.ai/)** is the campus platform from **[memorare.ai](https://memorare.ai/)** — explore and sign in at **[lms.memorare.ai](https://lms.memorare.ai/)** (Google and email via [Memorare Auth](https://auth.memorare.ai)).
 
 > [!TIP]
-> **[Open memorare ai](https://lms.memorare.ai/)** — no install required.
+> **[Explore Our Platform](https://lms.memorare.ai/)** — no install required. macOS app available as a lightweight web shell.
 
 ![memorare ai — Learning Hub with featured courses, course composer, and campus agents](.github/assets/memorare-lms-dashboard.jpg)
 
 ---
 
-<a id="how-it-works"></a>
+<a id="overview"></a>
 
-## How it works
+## Overview
 
-Instructional workflows (authoring, scheduling, assessment) share one system with **AI agents** grounded in course context. Instructors build and operate courses; learners consume content and progress through paths; agents chat and assist using materials tied to each course.
+| | |
+|---|---|
+| **Course Creation** | Build and deliver learning paths |
+| **Teach &amp; Assess** | Teaching, learning, and assessment |
+| **Agentic System** | Coordinated campus AI agents |
+| **Secure Operations** | All-in-one institutional LMS |
 
-| Layer | Role |
-| ----- | ---- |
-| **Learning hub** | Discovery, recommendations, learner home, browse |
-| **Course workspace** | Learn, discuss, bookmarks, progress, schedules |
-| **Instructor console** | Catalog, manage courses, users, analytics, tools |
-| **Agents** | Explore, create, configure, chat, campus claw flows |
-| **Auth &amp; billing** | Memorare Auth SSO, profiles, subscriptions and credits |
+---
+
+<a id="whats-included"></a>
+
+## What's Included
+
+### AI-native LMS
+
+All-in-one course creation, assessment, teaching, and learning—secure agents and apps in one campus workspace.
+
+### Agentic system inside courses
+
+Coordinate campus agents while you teach and learn—**Chat**, **Agents**, and **Tools** without leaving the platform.
+
+**memorarem agent**
+
+*Agent answered — Module 3 quiz help*
+
+Grounded in your course materials. Suggested review of Week 3 readings before the assessment. Chat saved to this course.
+
+### Operations included
+
+Support teaching, learning, and institutional operations from one coordinated system.
+
+[Explore Our Platform](https://lms.memorare.ai/) · [Pricing](https://lms.memorare.ai/#pricing)
 
 ---
 
 <a id="features"></a>
 
-## Features
+## Full platform features
+
+The live product at [lms.memorare.ai](https://lms.memorare.ai/) also includes:
 
 ### Identity, roles, and access
 
-- **🔐 Memorare Auth SSO** — Google and email; OAuth callback on production origin.
-- **🔁 Instructor ↔ learner** — Switch roles; instructor sidebar vs learner chrome; optional **learner portal** hostname.
-- **👤 Profiles** — Public profile, courses, skills, credentials, pathways, programs.
-- **🖥️ macOS desktop** — Tauri web shell; hosted sign-in and desktop handoff for native builds.
-- **🌐 Public marketing** — v2 landing, register, memorare claw entry, demo and legacy login flows.
+- Memorare Auth SSO (Google and email)
+- Instructor ↔ learner switch; optional learner portal hostname
+- Profiles — courses, skills, credentials, pathways, programs
+- macOS desktop web shell; v2 landing, register, memorare claw
 
 ### Courses and content
 
-- **📚 Course catalog &amp; manage** — Catalog browse, **all-courses** management, create / edit / schedule.
-- **🧭 Learning experience** — Per-course learn view, **progress**, **discussion**, **bookmarks**, **dates**.
-- **✍️ Authoring** — **Course creator**, **creator v2**, creation prompts, **explore course templates**, custom courses.
-- **🧩 edX-oriented APIs** — Catalog, import, syllabus and description generation, course images, agentic assists, course modes and prompts.
-- **🎙️ Voice** — Creator voice flows and usage tracking (ElevenLabs integration in app).
+- Course catalog, manage, create / edit / schedule
+- Learn view — progress, discussion, bookmarks, dates
+- Course creator, creator v2, templates, custom courses
+- edX-oriented import and generation APIs; creator voice (ElevenLabs)
 
 ### Agents and AI
 
-- **🤖 Explore agents** — Curated agent catalog for campus use cases.
-- **➕ Build agents** — Create, configure, and edit agents; agent chat and mentor-style sidebar agents.
-- **💬 Chat** — Course and platform chat APIs; agent configure sessions.
-- **🦞 memorare claw** — Dedicated claw experience and login-claw entry.
-- **🛠️ Tools &amp; customize** — Tools hub and per-tool customization (`/tools`, `/customize`).
-- **🔗 memorare ecosystem** — Team, Agents, Twin, Ed, CRM, Open Canvas, Credentials on [memorare.ai](https://memorare.ai/).
+- Explore agents catalog; create, configure, edit; agent chat
+- memorare claw; tools and customize
+- memorare ecosystem — Team, Agents, Twin, Ed, CRM, Open Canvas, Credentials on [memorare.ai](https://memorare.ai/)
 
 ### Analytics and operations
 
-- **📊 Learner analytics** — Courses, users (registered, active, at-risk), pathways, programs, resources.
-- **🧑‍🏫 Mentor analytics** — Mentors, financial, topics, transcripts; **Ask AI** insights.
-- **📈 Engagement** — Credentials and skills engagement views.
-- **🤖 Agent analytics** — Messages, topics, transcripts, retention, reports, imports, financial, users.
-- **👥 Administration** — Users, invite, learners, instructors, earnings, configure, notifications.
-- **📖 Support** — Support AI knowledge base; platform status.
+- Learner analytics — courses, users, pathways, programs, mentors, Ask AI, engagement
+- Agent analytics — messages, topics, transcripts, retention, reports, financial
+- Users, invite, earnings, configure, notifications, support AI KB
 
-### Learner experience
+### Billing
 
-- **🏠 Learner home** — Home, dashboard, browse, discover, recommended courses.
-- **📖 Enrolled courses** — Course list and deep-linked **course content** modules.
-- **🎯 Paths** — Pathways and programs in profile and analytics.
-
-### Billing and commercial
-
-- **💳 Subscriptions** — Monthly plans, checkout, cancel flow, billing success pages.
-- **🪙 Credits &amp; usage** — Credit packs, usage summary, sync credits, discount validation.
-- **🔔 Webhooks** — Billing webhooks for payment provider integration.
+- Subscriptions, credits, usage, discounts, webhooks
 
 ### Platform
 
-- **🔌 REST APIs** — Agents, billing, chat, creator-v2, edX, uploads, auth, control panel (`/cp`).
-- **🧱 Self-host ready** — Next.js 16 app; PM2 + reverse proxy deployment pattern.
-
-[Explore memorare ai](https://lms.memorare.ai/) · [Pricing](https://lms.memorare.ai/#pricing)
+- REST APIs; self-host with Next.js, PM2, and reverse proxy
 
 ---
 
@@ -126,63 +130,77 @@ Instructional workflows (authoring, scheduling, assessment) share one system wit
 
 ## Pricing
 
-Start building on **[memorare ai](https://lms.memorare.ai/#pricing)**.
+Start building with **memorare ai**
 
-| Plan | Highlights |
-| ------ | ------------ |
-| **Free** | Explore the platform; full access in test mode. |
-| **Subscription** | **$9.95 USD / month** — 50 users, 1 GB storage, 300,000 tokens/month; cancel anytime. |
-| **Enterprise** | Perpetual source license; on-premise, private cloud, or air-gapped; any LLM; pilot → scale. |
-| **Buy credits** | $5 / $20 / $100 / custom — usage-based credits on-platform. |
+### Free
 
-[Terms](https://lms.memorare.ai/) · [Privacy](https://lms.memorare.ai/)
+Get started and explore the platform.
+
+- [Try for free](https://lms.memorare.ai/)
+- Full access in test mode
+
+### Subscription
+
+Build more every month with recurring tokens.
+
+**$9.95 USD / month** — [Start with this Plan](https://lms.memorare.ai/#pricing)
+
+- 50 users
+- 1 GB data storage
+- 300,000 tokens every month
+- Cancel your monthly subscription at any time
+
+### Enterprise
+
+Own the entire platform
+
+[Contact us](https://lms.memorare.ai/)
+
+- Full source under a perpetual license
+- Deploy it on-premise, in your cloud, or air-gapped
+- Run any LLM
+- Start with a pilot, then scale up into your system
+
+### Buy Credits
+
+| Amount | Label |
+|--------|--------|
+| $5 | Trying it out |
+| $20 | Recommended |
+| $100 | Best value |
+| Other | Custom amount |
+
+[Terms of Use](https://lms.memorare.ai/) · [Privacy Policy](https://lms.memorare.ai/)
 
 ---
 
 <a id="access"></a>
 
-## Access memorare ai from anywhere
+## Access memorare ai
 
 | Surface | What you get |
 | -------- | ------------- |
-| **Web** | Full platform at [lms.memorare.ai](https://lms.memorare.ai/) |
-| **macOS app** | Tauri web shell (~6 MB) — same URL in a native window |
-| **Learner portal** | Optional learner-facing host for your deployment |
-
-### macOS desktop
-
-Web shell only (not a full offline copy). Requires **macOS 11+** and internet.
+| **Web** | [lms.memorare.ai](https://lms.memorare.ai/) |
+| **macOS** | ~6 MB web shell DMG — same URL in a native window |
+| **Learner portal** | Optional learner-facing host |
 
 ```bash
 xattr -dr com.apple.quarantine "/Applications/Memorare LMS.app"
 ```
 
-Use **`Memorare-LMS-web-shell-universal-0.1.0.dmg`** (~6–15 MB). *(Installer filename may still say “LMS”; the app loads memorare ai at lms.memorare.ai.)*
-
 ---
 
 <a id="deployment"></a>
 
-## Deployment modes
-
-### Hosted (recommended)
-
-**[lms.memorare.ai](https://lms.memorare.ai/)** — production memorare ai SaaS.
-
-### Self-hosted / development
+## Development &amp; this repository
 
 ```bash
-npm install
-npm run dev
+npm install && npm run dev
 npm run build && npm start
-npm run desktop:package:test   # macOS DMG
+npm run desktop:package:test
 ```
 
-See `docs/deployment-self-hosted.md` and `ecosystem.config.cjs` in the application repository.
-
-### This GitHub repository
-
-**[memorarem-bimsara](https://github.com/Bimsara132/memorarem-bimsara)** — README, branding, and screenshots for **memorare ai**. Application source deploys to **lms.memorare.ai**.
+**[memorarem-bimsara](https://github.com/Bimsara132/memorarem-bimsara)** — public README and assets for memorare ai. Application source deploys to **lms.memorare.ai**.
 
 ---
 
@@ -190,34 +208,41 @@ See `docs/deployment-self-hosted.md` and `ecosystem.config.cjs` in the applicati
 
 ## FAQ
 
-**What is memorare ai?**  
-The AI-native education platform from memorare.ai: courses, campus agents, assessment, analytics, tools, and billing in one product. Sign in at **lms.memorare.ai**.
+### What is memorare ai?
 
-**What can agents do?**  
-Course-grounded chat, configurable campus agents, explore catalog, claw flows, and agent analytics tied to your learning data.
+An AI-native LMS and agentic system—all-in-one for the new ed platform of the future, with secure, coordinated agents and apps for course creation, assessment, teaching, learning, and operations. Use it at **[lms.memorare.ai](https://lms.memorare.ai/)**.
 
-**How do I sign in?**  
-Google or email via Memorare Auth at **https://lms.memorare.ai**.
+### What operations does it cover?
 
-**What is the macOS app?**  
-A small window around the live memorare ai site — always up to date with production.
+Course creation, assessment, teaching, learning, and related campus operations—so faculty, learners, and staff work in one coordinated system.
 
-**How does pricing work?**  
-Free tier, **$9.95/mo** subscription, credit packs, and enterprise — on the [pricing page](https://lms.memorare.ai/#pricing).
+### Can agents use LMS data?
+
+Yes. Connect learning data to agents for recruiting, retention, mentoring, and support.
+
+### How does pricing work?
+
+Start free to explore, or upgrade for recurring capacity. Contact us for institution-specific deployments.
+
+### The AI-Native University
+
+*Blueprint for the Institution of the Future* — by Mikel Amigot ([memorare.ai](https://memorare.ai/))
 
 ---
 
 ## Get started
 
-**[Explore memorare ai →](https://lms.memorare.ai/)**
+**[Explore Our Platform](https://lms.memorare.ai/)**
 
 ---
 
 <p align="center">
-  <sub>Last updated 31 December 2026</sub><br /><br />
-  © 2026 <a href="https://memorare.ai/">memorare.ai</a> — 845 Third Avenue, 6th Fl, New York, NY 10022<br />
-  <a href="https://lms.memorare.ai/">Terms</a> ·
-  <a href="https://lms.memorare.ai/">Privacy</a> ·
-  <a href="https://lms.memorare.ai/">Contact</a> ·
+  <sub>Copy aligned with <a href="https://memorare.ai/">memorare.ai</a> · Last updated 31 December 2026</sub><br /><br />
+  © 2026 <a href="https://memorare.ai/">memorare.ai</a> — 845 Third Avenue, 6th Fl, New York, NY 10022 — Made in U.S.A.<br />
+  <a href="https://lms.memorare.ai/">Terms of Use</a> ·
+  <a href="https://lms.memorare.ai/">Privacy Policy</a> ·
+  <a href="https://lms.memorare.ai/">About</a> ·
+  <a href="https://lms.memorare.ai/">Contact</a><br /><br />
+  <a href="https://lms.memorare.ai/">Explore Our Platform</a> ·
   <a href="#readme-top">Back to top ↑</a>
 </p>

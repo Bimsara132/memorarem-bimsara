@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://lms.memorare.ai/" target="_blank">
-    <img src="https://img.shields.io/badge/platform-lms.memorare.ai-2ea44f?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJ3aGl0ZSI+PHBhdGggZD0iTTEyIDJMMTMuMDkgOC4yNkwyMCA5bC01LjUgNC43NEwxNi4xOCAyMUwxMiAxNy43N0w3LjgyIDIxTDkuNSAxMy43NEw0IDlsNi45MS0uNzRMMTIgMnoiLz48L3N2Zz4=" alt="Platform" />
+    <img src="https://img.shields.io/badge/platform-lms.memorare.ai-2ea44f?style=flat-square" alt="Platform" />
   </a>
   <a href="https://memorare.ai/" target="_blank">
     <img src="https://img.shields.io/badge/website-memorare.ai-blue?style=flat-square" alt="Website" />

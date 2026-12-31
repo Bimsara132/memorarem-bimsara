@@ -18,7 +18,7 @@
   </a>
 </p>
 
-# memorare ai — AI-native LMS and agentic system
+# AI-Native LMS and Agentic System
 
 > All-in-one in the new ed platform of the future. Secure, coordinated agents and apps for course creation, assessment, teaching, learning, and all kinds of operations.
 

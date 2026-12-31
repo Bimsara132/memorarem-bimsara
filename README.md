@@ -8,13 +8,13 @@
 
 <p align="center">
   <a href="https://lms.memorare.ai/" target="_blank">
-    <img src="https://img.shields.io/badge/platform-lms.memorare.ai-2ea44f?style=flat-square" alt="Platform" />
+    <img src="https://img.shields.io/badge/platform-lms.memorare.ai-38A1E5?style=flat-square" alt="Platform" />
   </a>
   <a href="https://memorare.ai/" target="_blank">
-    <img src="https://img.shields.io/badge/website-memorare.ai-blue?style=flat-square" alt="Website" />
+    <img src="https://img.shields.io/badge/website-memorare.ai-4F8DF8?style=flat-square" alt="Website" />
   </a>
   <a href="https://lms.memorare.ai/#pricing" target="_blank">
-    <img src="https://img.shields.io/badge/Pricing%20%26%20plans-view-2563eb?style=flat-square" alt="Pricing and plans" />
+    <img src="https://img.shields.io/badge/Pricing%20%26%20plans-view-6D8BFF?style=flat-square" alt="Pricing and plans" />
   </a>
 </p>
 

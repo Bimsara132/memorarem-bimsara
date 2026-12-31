@@ -2,148 +2,193 @@
 
 <p align="center">
   <a href="https://lms.memorare.ai/">
-    <img src="images/memorareailogo.png" alt="memorare.ai" width="140" />
+    <img src="images/memorare-logo-wordmark.png" alt="memorare.ai" width="55%" />
   </a>
 </p>
 
-<h1 align="center">memorare LMS</h1>
+<h1 align="center">AI-Native LMS &amp; Agentic System for Campus</h1>
 
 <p align="center">
-  <strong>The learning layer where courses, catalogs, and AI agents share one campus-grade shell.</strong>
+  <strong>All-in-one in the new ed platform of the future.</strong><br />
+  Secure, coordinated agents and apps for course creation, assessment, teaching, learning, and all kinds of operations.
 </p>
 
 <p align="center">
   <a href="https://lms.memorare.ai/" target="_blank">
-    <img src="https://img.shields.io/badge/demo-lms.memorare.ai-blue" alt="Live demo" />
+    <img src="https://img.shields.io/badge/platform-lms.memorare.ai-blue" alt="Live platform" />
+  </a>
+  <a href="https://lms.memorare.ai/" target="_blank">
+    <img src="https://img.shields.io/badge/Explore-Our%20Platform-2ea44f" alt="Explore our platform" />
   </a>
   <a href="https://memorare.ai/" target="_blank">
     <img src="https://img.shields.io/badge/website-memorare.ai-blue" alt="Website" />
   </a>
-  <a href="https://github.com/memorareai/memorareai/blob/main/LICENSE" target="_blank">
+  <a href="https://github.com/Bimsara132/memorarem-bimsara/blob/main/LICENSE" target="_blank">
     <img src="https://img.shields.io/badge/license-Apache%202.0-blue" alt="License" />
-  </a>
-  <a href="lmstemplate/" target="_blank">
-    <img src="https://img.shields.io/badge/templates-HTML%20%2F%20CSS-lightgrey" alt="Templates" />
   </a>
 </p>
 
 <p align="center">
+  <a href="#platform">Platform</a>
+  ·
+  <a href="#whats-included">What's included</a>
+  ·
+  <a href="#pricing">Pricing</a>
+  ·
+  <a href="#faq">FAQ</a>
+  ·
   <a href="#quick-start">Quick start</a>
   ·
-  <a href="#how-memorare-lms-works">How it works</a>
-  ·
-  <a href="#-features">Features</a>
-  ·
-  <a href="#deployment">Deployment</a>
-  ·
-  <a href="#documentation-map">Docs map</a>
-  ·
-  <a href="#related-projects">Inspired by</a>
+  <a href="#repository-layout">Repository</a>
 </p>
 
 ---
 
-> “Every LMS has a chat widget. We wanted **agents in the workflow**—next to the catalog, inside the course, on the instructor’s desk—not buried in settings.”
+**[memorare LMS](https://lms.memorare.ai/)** is an **AI-native learning management system** and **agentic campus layer** in one workspace. Faculty, learners, and staff get course creation, teaching, assessment, and institutional operations—with **Chat**, **Agents**, and **Tools** that stay inside the LMS instead of scattered across add-ons.
 
-**[memorare LMS](https://lms.memorare.ai/)** is the open learning experience for **[memorare.ai](https://memorare.ai/)**: a **course hub**, **creator composer**, and **multi-agent workspace** (Teacher Assistant, course builder, student affairs, operations, and custom agents) in a single, institution-branded UI.
+**[Explore our platform →](https://lms.memorare.ai/)**
 
-This repository is the **reference front end**—production HTML/CSS templates, shared shell components, and small dev utilities. Pair it with memorare’s APIs (auth, enrollments, courses, agents, analytics) for a full stack, or host the templates alone behind your gateway.
+This repository contains the **open reference UI** (HTML/CSS templates, Learning Hub routes, and dev scripts) that powers the product experience at **[lms.memorare.ai](https://lms.memorare.ai/)**. Wire it to memorare APIs for a full deployment, or self-host the templates behind your gateway.
 
 | | |
 |---|---|
-| **Live product** | [https://lms.memorare.ai/](https://lms.memorare.ai/) |
-| **Audience** | Higher ed, K–12, workforce L&D, training providers |
-| **What you ship** | Catalog + authoring + agent catalog + in-context Genius workspace |
-| **This repo** | Static templates, no secrets, self-hostable presentation layer |
+| **Product** | [https://lms.memorare.ai/](https://lms.memorare.ai/) |
+| **Positioning** | AI-native LMS + coordinated campus agents |
+| **For** | Higher ed, K–12, workforce L&D, training providers |
+| **This repo** | Presentation layer & Learning Hub templates |
 
 > [!TIP]
-> Preview the Learning Hub locally in one command:
+> Try the live product at **[lms.memorare.ai](https://lms.memorare.ai/)**, or preview templates locally:
 >
 > ```bash
 > python3 scripts/nocache-server.py
 > ```
 >
-> Then open **http://localhost:8080/** (redirects to the catalog homepage).
+> Open **http://localhost:8080/** → Learning Hub catalog.
 
 ---
 
-## How memorare LMS works
+## Platform
 
-memorare LMS combines two ideas that are usually separate products:
+Four pillars from the **[lms.memorare.ai](https://lms.memorare.ai/)** experience:
 
-1. **A learning platform** — courses, categories, enrollment patterns, instructor admin (the reliability educators expect from systems like [Moodle](https://github.com/moodle/moodle)).
-2. **An agent platform** — configurable assistants, chat workspaces, voice-ready composers, and org-wide agent directories (the product depth you see in stacks like [Onyx](https://github.com/onyx-dot-app/onyx), [OpenClaw](https://github.com/openclaw/openclaw), or [Hermes Agent](https://github.com/nousresearch/hermes-agent)).
+| Pillar | What it means |
+|--------|----------------|
+| **Course creation** | Build and deliver learning paths |
+| **Teach & assess** | Teaching, learning, and assessment in one flow |
+| **Agentic system** | Coordinated campus AI agents inside courses |
+| **Secure operations** | All-in-one institutional LMS with policy-aware access |
 
 ```text
-┌──────────────────────────────────────────────────────────────────┐
-│                    lms.memorare.ai (browser)                      │
-├─────────────┬────────────────────────────────────────────────────┤
-│ Shell       │ Learning surfaces                                   │
-│ · Sidebar   │ · Catalog / homepage / learner home                 │
-│ · Agents    │ · Course details · create & manage courses          │
-│ · Profile   │ · Agent gallery · create agent · Genius workspace   │
-└─────────────┴────────────────────────────────────────────────────┘
-                              │
-                              ▼
-              ┌────────────────────────────────┐
-              │ memorare services (your deploy) │
-              │ SSO · courses · agents · RAG   │
-              └────────────────────────────────┘
+┌────────────────────────────────────────────────────────────────────┐
+│                      lms.memorare.ai                                │
+├──────────────┬─────────────────────────────────────────────────────┤
+│ Campus shell │ Course creation · teach & assess · operations       │
+│ Agents       │ memorarem agent · Genius / Teacher Assistant        │
+│              │ Create agent · agent gallery · tools & chat         │
+└──────────────┴─────────────────────────────────────────────────────┘
+                                 │
+                                 ▼
+              ┌─────────────────────────────────────┐
+              │ memorare backend (your deployment)   │
+              │ auth · courses · agents · LMS data   │
+              └─────────────────────────────────────┘
 ```
 
-**Templates** in this repo define the UX contract: composers, tabs, chat columns, and admin shells. **Your backend** supplies users, content, streaming agent replies, tools, and permissions—the same split many agent products use between a rich client and a policy-aware API.
+Agents can use **LMS-connected data**—for recruiting, retention, mentoring, and learner support—while chats stay **grounded in course materials** and scoped to the active course.
 
-Hub pages use **scoped CSS** and `:has()` mode switches (for example `#agent-pick-genius-ai`) so agent workspaces can open inside the course dashboard without a heavy SPA framework—helpful for static hosting and fast institutional rollouts.
+---
+
+## What's included
+
+### AI-native LMS
+
+All-in-one **course creation**, **assessment**, **teaching**, and **learning**—secure agents and apps in one campus workspace.
+
+### Agentic system inside courses
+
+Coordinate campus agents while you teach and learn—**Chat**, **Agents**, and **Tools** without leaving the LMS.
+
+Example in-product pattern (from [lms.memorare.ai](https://lms.memorare.ai/)):
+
+- **memorarem agent** answers in context—e.g. *“Module 3 quiz help”*
+- Grounded in course materials, with suggestions tied to weekly readings
+- Conversation saved to the course
+
+### Operations included
+
+Support teaching, learning, and **institutional operations** from one coordinated LMS—so staff and faculty are not juggling separate systems.
+
+### Template repo (this project)
+
+| Capability | In templates |
+|------------|----------------|
+| Learning Hub & catalog | `homepage/`, categories, featured, more courses |
+| Create & manage courses | `createcourse/`, `manage/`, `coursedetails/` |
+| Agents | `createagent/`, `allagents/`, `agentview/`, `memorareagent/` |
+| Learner home | `homepage_learner/` |
+| Embeds | `embed/` for portals and iframes |
+| Genius workspace UI | `cch-genius-workspace` — Teacher Assistant pattern |
 
 ---
 
 ## ⭐ Features
 
-- **📚 Course hub:** Catalog homepage, categories, featured rails, extended listings, and embeddable fragments for parent portals.
-- **✏️ Creator composer:** Prompt-first “build a course” entry and guided create-course flows.
-- **🤖 Custom agents:** Create-agent workspace with live chat preview; browse all agents and open dedicated agent views.
-- **🎓 Genius AI (Teacher Assistant):** Full-height `cch-genius-workspace` inside the dashboard—chat, panels, channels (UI-ready for API wiring).
-- **👥 Role-aware UX:** Instructor hub patterns vs `homepage_learner` for learners; agent column variants under `memorareagent/`.
-- **🎙️ Voice-ready prompts:** Dictate/send affordances on composers (browser Speech APIs where enabled).
-- **🧩 Portable pages:** Each route under `lmstemplate/templates 2/` ships with colocated assets for CDN or path-based deploys.
-- **♿ Accessible shell:** Landmarks, labeled controls, keyboard-friendly navigation (`smodal-*` sidebar patterns).
+- **📚 Course hub** — Catalog, composer, discovery rails, embeddable views  
+- **✏️ Authoring** — Prompt-first course creation and admin surfaces  
+- **🤖 Custom agents** — Builder with live preview; org-wide agent directory  
+- **🎓 Teacher Assistant / Genius** — Full agent workspace in the course dashboard  
+- **🔗 LMS-aware agents** — UX for course-grounded chat (wire to your RAG/API)  
+- **👥 Instructor & learner** — Role-specific hub and homepage templates  
+- **🎙️ Voice-ready composers** — Dictate / send on supported browsers  
+- **♿ Accessible shell** — Labeled nav, landmarks, keyboard-friendly controls  
 
-memorare LMS is designed to work with **hosted or self-hosted** model and agent runtimes—you bring the provider; templates stay provider-agnostic.
+---
+
+## Pricing
+
+Plans on **[lms.memorare.ai](https://lms.memorare.ai/)** (summary):
+
+| Plan | Summary |
+|------|---------|
+| **Free** | Get started and explore the platform; full access in test mode |
+| **Subscription** | Build every month with recurring capacity (e.g. users, storage, monthly tokens) |
+| **Enterprise** | Own the platform—perpetual source license, on-prem / cloud / air-gapped, any LLM, pilot → scale |
+| **Buy credits** | Pay-as-you-go credits for additional usage |
+
+Start free on the site, upgrade when you need capacity, or **[contact us](https://lms.memorare.ai/)** for institution-specific deployments.
+
+---
+
+## FAQ
+
+**What is memorare LMS?**  
+An AI-native LMS and agentic system—all-in-one for course creation, assessment, teaching, learning, and operations, with secure, coordinated agents and apps.
+
+**What operations does it cover?**  
+Course creation, assessment, teaching, learning, and related campus operations so faculty, learners, and staff work in one coordinated system.
+
+**Can agents use LMS data?**  
+Yes. Connect learning data to agents for recruiting, retention, mentoring, and support.
+
+**How does pricing work?**  
+Start free to explore, or upgrade for recurring capacity. Contact us for enterprise and campus-wide deployments.
+
+Full FAQ: **[lms.memorare.ai](https://lms.memorare.ai/)**
 
 ---
 
 ## Security and data sovereignty
 
-Institutional learning data and agent transcripts are sensitive. A full memorare deployment should keep **authentication, course content, and agent logs** inside your chosen boundary (campus VPC, sovereign cloud, or managed region).
+Learning content and agent transcripts belong in **your** boundary. Enterprise options on [lms.memorare.ai](https://lms.memorare.ai/) include on-premise, your cloud, or air-gapped deployment and **your choice of LLM**.
 
-This repository ships **UI only**—no API keys, no student PII, no default telemetry. When you connect templates to memorare APIs:
-
-- Enforce **SSO / LTI** at the edge before serving hub HTML.
-- Scope **agent knowledge** per course, role, and tenant.
-- Use **short-lived tokens** for composer and chat endpoints.
-- Prefer **self-hosted** static assets or your own CDN origin for white-label installs.
-
----
-
-## Access memorare LMS from everywhere
-
-| Surface | Who | What |
-|---------|-----|------|
-| **Web — Learning Hub** | Instructors & admins | Catalog, composer, agent entry, course admin |
-| **Web — Learner home** | Students | Discovery and learner-oriented hub |
-| **In-course Genius workspace** | Teachers & TAs | Agent assistant alongside course context |
-| **Embed routes** | Portals & intranets | Partial catalog HTML for iframes and mashups |
-| **Agent column** | Instructor / learner embeds | Side rail agents without leaving the page |
-
-Same navigation and design tokens apply across surfaces so agents feel **native to the LMS**, not third-party widgets.
+This UI repository ships **no secrets** and **no student data**. When you connect templates to production APIs, use SSO/LTI, role-scoped agent knowledge, and short-lived tokens for chat and composers.
 
 ---
 
 ## Quick start
 
-**Prerequisites:** Modern browser; optional Python 3.9+ or Node 18+.
-
-From the repository root (`memorareai-template`):
+From `memorareai-template` (or this repo once templates are added):
 
 ```bash
 python3 scripts/nocache-server.py
@@ -152,39 +197,24 @@ python3 scripts/nocache-server.py
 | Step | Action |
 |------|--------|
 | 1 | Open **http://localhost:8080/** |
-| 2 | You land on `lmstemplate/templates 2/homepage/homepage.html` |
-| 3 | Explore **Create agent**, **All agents**, **Manage**, and course flows via hub navigation |
-
-**Without Python:**
+| 2 | Entry: `lmstemplate/templates 2/homepage/homepage.html` |
+| 3 | Navigate **Create agent**, **All agents**, courses, and manage flows |
 
 ```bash
 npx --yes serve . -p 8080
 ```
 
-Use the nocache server while editing CSS so browsers do not serve stale styles.
+**Production UX reference:** always compare against **[https://lms.memorare.ai/](https://lms.memorare.ai/)**.
 
 ---
 
 ## Deployment
 
-### Managed (reference)
-
-**[lms.memorare.ai](https://lms.memorare.ai/)** runs the same template families on memorare’s managed stack—use it as the visual and UX reference for your fork.
-
-### Self-hosted (this repo)
-
-| Mode | Best for | Includes |
-|------|----------|----------|
-| **Static templates** | Fast UI pilot, design system handoff | HTML/CSS/assets only; you wire `fetch` to your APIs |
-| **Full memorare stack** | Production campus / enterprise | SSO, course service, agent runtime, analytics (outside this repo) |
-
-**Checklist:**
-
-1. Upload repo root (or only `lmstemplate/templates 2/`) to object storage or nginx.
-2. Set **base paths** if not served from `/`.
-3. Point composers and chat to your **agent API** (streaming, tools, RAG).
-4. Cache-bust HTML on release; long-cache hashed static assets.
-5. Use `embed/` for portal integrations.
+| Mode | Description |
+|------|-------------|
+| **SaaS** | [lms.memorare.ai](https://lms.memorare.ai/) — explore, subscribe, or enterprise |
+| **Self-hosted UI** | Deploy this template tree to static hosting; connect your memorare APIs |
+| **Enterprise** | Full platform ownership per [pricing](https://lms.memorare.ai/) |
 
 ---
 
@@ -192,118 +222,55 @@ Use the nocache server while editing CSS so browsers do not serve stale styles.
 
 ```text
 memorareai-template/
-├── index.html              → redirects to Learning Hub homepage
-├── images/                 → shared brand assets
-├── css/                    → extracted shared styles (e.g. creator hub)
-├── scripts/
-│   ├── nocache-server.py   → local preview (:8080)
-│   ├── split-hub-pages.mjs → monolith → multi-page split
-│   └── scaffold-*.mjs      → page generators
-└── lmstemplate/
-    ├── instructor/ · learner/
-    └── templates 2/        → primary routes (see table below)
+├── index.html                 → Learning Hub redirect
+├── images/
+│   └── memorare-logo-wordmark.png
+├── scripts/nocache-server.py
+└── lmstemplate/templates 2/   → homepage, createagent, courses, agents, …
 ```
-
-### Main routes (`lmstemplate/templates 2/`)
-
-| Directory | Purpose |
-|-----------|---------|
-| `homepage/` | Catalog home, composer, agent picker |
-| `homepage_learner/` | Learner-facing home |
-| `createcourse/` · `coursedetails/` | Authoring and detail |
-| `createagent/` · `allagents/` · `agentview/` | Agent builder and directory |
-| `categories/` · `featured/` · `morecourses/` | Discovery |
-| `manage/` · `users/` · `configure/` | Administration |
-| `embed/` · `memorareagent/` | Embeds and agent column |
 
 ---
 
 ## Development
 
-**Regenerate hub pages from monolith source:**
-
 ```bash
 node scripts/split-hub-pages.mjs
-```
-
-**Scaffold pages:**
-
-```bash
 node scripts/scaffold-createcourse-page.mjs
-node scripts/scaffold-configure-page.mjs
-node scripts/scaffold-featured-page.mjs
 ```
 
-**Conventions**
-
-| Prefix | Meaning |
-|--------|---------|
+| CSS prefix | Area |
+|------------|------|
 | `cch-*` | Creator / course hub |
-| `smodal-*` | App shell & sidebar |
-| `aws-*` · `cch-genius-workspace` | Agent workspace |
+| `smodal-*` | App shell |
+| `cch-genius-workspace` | In-course agent workspace |
 
 ---
 
-## Documentation map
+## Related projects (patterns)
 
-| Goal | Start here |
-|------|------------|
-| Run locally | [Quick start](#quick-start) |
-| Understand agents + courses together | [How memorare LMS works](#how-memorare-lms-works) |
-| Find a screen to customize | [Main routes](#main-routes-lmstemplatetemplates-2) |
-| Ship to production | [Deployment](#deployment) |
-| Institution privacy posture | [Security and data sovereignty](#security-and-data-sovereignty) |
-| Report bugs or request features | [GitHub Issues](https://github.com/memorareai/memorareai/issues) |
-
----
-
-## Related projects (what we learned from)
-
-memorare LMS is not a fork of these projects—we borrowed **patterns** that fit education + agents:
-
-| Project | Link | What we took as inspiration |
-|---------|------|-----------------------------|
-| **Onyx** | [github.com/onyx-dot-app/onyx](https://github.com/onyx-dot-app/onyx) | Agent-first UX, self-host narrative, feature clarity, deployment story |
-| **OpenClaw** | [github.com/openclaw/openclaw](https://github.com/openclaw/openclaw) | One-command onboarding, “how it fits together,” documentation map |
-| **Hermes Agent** | [github.com/nousresearch/hermes-agent](https://github.com/nousresearch/hermes-agent) | Composable agent harness and tool-facing workflows |
-| **Moodle** | [github.com/moodle/moodle](https://github.com/moodle/moodle) | Course-centric IA, roles, and long-lived open learning community |
-
----
-
-## Roadmap
-
-- [ ] Documented API binding examples (courses, enrollments, agent chat SSE)
-- [ ] Shared single source for `cch-genius-workspace` CSS across pages
-- [ ] LTI / SSO integration notes per environment
-- [ ] Optional dark theme tokens for institutions
-- [ ] Smoke tests: catalog → course → Genius chat
-
-Track work via [GitHub Issues](https://github.com/memorareai/memorareai/issues).
+| Project | Inspiration |
+|---------|-------------|
+| [Onyx](https://github.com/onyx-dot-app/onyx) | Agent + knowledge UX, deployment narrative |
+| [OpenClaw](https://github.com/openclaw/openclaw) | Composable agents, docs structure |
+| [Hermes Agent](https://github.com/nousresearch/hermes-agent) | Tool-forward agent harness |
+| [Moodle](https://github.com/moodle/moodle) | Course-centric LMS and community |
 
 ---
 
 ## Contributing
 
-1. Fork → branch → edit templates.  
-2. Preview with `python3 scripts/nocache-server.py`.  
-3. Open a PR with **screenshots** for UI changes.  
-4. Do not commit secrets, real rosters, or unlicensed media.
+Fork, edit templates, preview with `python3 scripts/nocache-server.py`, open a PR with screenshots. No credentials or real roster data in commits.
 
 ---
 
 ## License
 
-Copyright © memorare.ai.  
-Licensed under the **Apache License 2.0** unless otherwise stated in `LICENSE`.
-
----
+Copyright © [memorare.ai](https://memorare.ai/). Apache License 2.0 unless stated otherwise in `LICENSE`.
 
 <p align="center">
-  <a href="https://memorare.ai/">memorare.ai</a>
-  ·
-  <a href="https://lms.memorare.ai/">lms.memorare.ai</a>
-  ·
+  © 2026 <a href="https://memorare.ai/">memorare.ai</a> ·
+  <a href="https://lms.memorare.ai/">lms.memorare.ai</a> ·
+  Made in U.S.A.<br />
+  <a href="https://lms.memorare.ai/">Explore our platform</a> ·
   <a href="#readme-top">Back to top ↑</a>
 </p>
-
-<p align="center"><em>Learn with agents. Teach with agents. Run your institution on memorare.</em></p>

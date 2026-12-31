@@ -137,6 +137,10 @@ All-in-one course creation, assessment, teaching, and learning—secure agents a
 
 Coordinate campus agents while you teach and learn—**Chat**, **Agents**, and **Tools** without leaving the platform.
 
+### Agent creation
+
+**Explore**, **create**, and **configure** campus agents—from the agent catalog and **course creator** to per-agent edit flows. Build agents for teaching, support, and operations, then chat with them inside the courses they serve.
+
 ### Operations included
 
 Support teaching, learning, and institutional operations from one coordinated system.

@@ -112,18 +112,16 @@ npm run desktop:package:test   # macOS DMG (~6 MB)
 
 ---
 
-## 🏢 memorare ai for Enterprise
+## 🏢 Enterprise
 
-memorare ai is built for individual educators through entire institutions:
+Own the entire platform
 
-- **📦 Full source** under a perpetual license — deploy on-premise, in your cloud, or air-gapped.
-- **🧠 Any LLM** — Run the models your policy allows; start with a pilot, then scale campus-wide.
-- **🔐 Memorare Auth** — Centralized sign-in with Google and email; production-grade OAuth on your domain.
-- **📊 Analytics** — Learner, mentor, and agent analytics for adoption and outcomes.
-- **🤖 Agents on LMS data** — Connect learning data to recruiting, retention, mentoring, and support.
-- **🛠️ Operations included** — Teaching, learning, and institutional workflows in one coordinated system.
+- Full source under a perpetual license
+- Deploy it on-premise, in your cloud, or air-gapped
+- Run any LLM
+- Start with a pilot, then scale up into your system
 
-For plan details, see **[pricing on lms.memorare.ai](https://lms.memorare.ai/#pricing)**.
+[Contact us](https://lms.memorare.ai/) · [Pricing](https://lms.memorare.ai/#pricing)
 
 ---
 

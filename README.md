@@ -18,7 +18,7 @@
   </a>
 </p>
 
-# AI-Native LMS and Agentic System
+<h1 align="center">AI-Native LMS and Agentic System</h1>
 
 > All-in-one in the new ed platform of the future. Secure, coordinated agents and apps for course creation, assessment, teaching, learning, and all kinds of operations.
 

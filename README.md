@@ -1,22 +1,22 @@
 <a name="readme-top"></a>
 
 <h2 align="center">
-  <a href="https://memorare.ai/">
+  <a href="https://memorare.ai/" target="_blank" rel="noopener noreferrer">
     <img width="50%" src="images/memorare-logo-wordmark.png" alt="memorare ai" />
   </a>
 </h2>
 
 <p align="center">
-  <a href="https://memorare.ai/" target="_blank">
+  <a href="https://memorare.ai/" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/platform-memorare.ai-38A1E5?style=flat-square" alt="Platform" />
   </a>
-  <a href="https://memorare.ai/" target="_blank">
+  <a href="https://memorare.ai/" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/website-memorare.ai-4F8DF8?style=flat-square" alt="Website" />
   </a>
-  <a href="https://memorare.ai/#pricing" target="_blank">
+  <a href="https://memorare.ai/#pricing" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Pricing%20%26%20plans-view-6D8BFF?style=flat-square" alt="Pricing and plans" />
   </a>
-  <a href="https://memorare.ai/download" target="_blank">
+  <a href="https://memorare.ai/download" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Desktop%20app-download-38A1E5?style=flat-square" alt="Desktop app download" />
   </a>
 </p>
@@ -24,14 +24,14 @@
 <h1 align="center">AI-Native LMS and Agentic System</h1>
 
 <p align="center">
-  <a href="https://memorare.ai/" style="display:inline-block;margin:4px 6px;padding:13px 22px;border-radius:10px;color:#3b82f6;font-weight:600;font-size:15px;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(180deg,#ffffff 0%,#eef4ff 100%);border:1px solid #dce8ff;">Explore Our Platform</a>
-  <a href="https://memorare.ai/#pricing" style="display:inline-block;margin:4px 6px;padding:13px 22px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);">Pricing &amp; plans</a>
-  <a href="https://memorare.ai/download" style="display:inline-block;margin:4px 6px;padding:13px 22px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);">Download desktop app</a>
+  <a href="https://memorare.ai/" target="_blank" style="display:inline-block;margin:4px 6px;padding:13px 22px;border-radius:10px;color:#3b82f6;font-weight:600;font-size:15px;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(180deg,#ffffff 0%,#eef4ff 100%);border:1px solid #dce8ff;" rel="noopener noreferrer">Explore Our Platform</a>
+  <a href="https://memorare.ai/#pricing" target="_blank" style="display:inline-block;margin:4px 6px;padding:13px 22px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);" rel="noopener noreferrer">Pricing &amp; plans</a>
+  <a href="https://memorare.ai/download" target="_blank" style="display:inline-block;margin:4px 6px;padding:13px 22px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);" rel="noopener noreferrer">Download desktop app</a>
 </p>
 
 > All-in-one in the new ed platform of the future. Secure, coordinated agents and apps for course creation, assessment, teaching, learning, and all kinds of operations.
 
-**[memorare ai](https://memorare.ai/)** is the campus platform from **[memorare.ai](https://memorare.ai/)** — one workspace where instructors author and operate courses, learners progress through paths, and **agents stay grounded in course materials** instead of generic public knowledge.
+**<a href="https://memorare.ai/" target="_blank" rel="noopener noreferrer">memorare ai</a>** is the campus platform from **<a href="https://memorare.ai/" target="_blank" rel="noopener noreferrer">memorare.ai</a>** — one workspace where instructors author and operate courses, learners progress through paths, and **agents stay grounded in course materials** instead of generic public knowledge.
 
 Beyond traditional LMS modules, memorare ai coordinates **Chat**, **Agents**, and **Tools** inside the same sign-in and the same data model faculty and learners already use.
 
@@ -63,12 +63,12 @@ Instead of agents that only know the public internet, memorare ai keeps **chat s
 - **💬 Chat & Tools:** Course-grounded chat, tools hub, and customize flows without leaving the platform.
 - **📊 Analytics:** Learner analytics, agent analytics, mentors, engagement, and operational reports.
 - **👤 Profiles & paths:** Skills, credentials, pathways, and programs for learners and instructors.
-- **💳 Billing:** Subscriptions, credits, and usage — see **[Pricing & plans](https://memorare.ai/#pricing)**.
-- **🖥️ Desktop app:** Lightweight macOS app (~6 MB) — same LMS as the browser. **[Download](https://memorare.ai/download)**.
+- **💳 Billing:** Subscriptions, credits, and usage — see **<a href="https://memorare.ai/#pricing" target="_blank" rel="noopener noreferrer">Pricing & plans</a>**.
+- **🖥️ Desktop app:** Lightweight macOS app (~6 MB) — same LMS as the browser. **<a href="https://memorare.ai/download" target="_blank" rel="noopener noreferrer">Download</a>**.
 
-memorare ai runs on **Memorare Auth** (Google and email) and connects to the broader **[memorare.ai](https://memorare.ai/)** ecosystem — Team, Twin, Ed, CRM, **[Open Canvas](https://memorare.ai/opencanvas)**, and more.
+memorare ai runs on **Memorare Auth** (Google and email) and connects to the broader **<a href="https://memorare.ai/" target="_blank" rel="noopener noreferrer">memorare.ai</a>** ecosystem — Team, Twin, Ed, CRM, **<a href="https://memorare.ai/opencanvas" target="_blank" rel="noopener noreferrer">Open Canvas</a>**, and more.
 
-Learn more on **[memorare.ai](https://memorare.ai/)**, **[Explore Our Platform](https://memorare.ai/)**, and **[Pricing & plans](https://memorare.ai/#pricing)**.
+Learn more on **<a href="https://memorare.ai/" target="_blank" rel="noopener noreferrer">memorare.ai</a>**, **<a href="https://memorare.ai/" target="_blank" rel="noopener noreferrer">Explore Our Platform</a>**, and **<a href="https://memorare.ai/#pricing" target="_blank" rel="noopener noreferrer">Pricing & plans</a>**.
 
 ---
 
@@ -90,7 +90,7 @@ You control where the app runs: **hosted SaaS** at memorare.ai, **self-hosted** 
 
 The same platform and permissions apply whether you open a browser or the macOS app.
 
-- **Web** — Full memorare ai at [memorare.ai](https://memorare.ai/): courses, agents, analytics, and billing.
+- **Web** — Full memorare ai at <a href="https://memorare.ai/" target="_blank" rel="noopener noreferrer">memorare.ai</a>: courses, agents, analytics, and billing.
 - **Learner portal** — Optional learner-facing host for your deployment.
 
 ### Memorare Desktop (macOS)
@@ -99,7 +99,7 @@ Install memorare ai as a **desktop app** — the same LMS you use in the browser
 
 | | |
 |---|---|
-| **Download** | **[memorare.ai/download](https://memorare.ai/download)** |
+| **Download** | **<a href="https://memorare.ai/download" target="_blank" rel="noopener noreferrer">memorare.ai/download</a>** |
 | **Requires** | macOS 11 or newer |
 | **Install** | Open the DMG → drag **Memorare LMS** into **Applications** → eject the DMG |
 
@@ -109,7 +109,7 @@ Install memorare ai as a **desktop app** — the same LMS you use in the browser
 
 ## 🚀 Deployment modes
 
-> Production today is **[memorare.ai](https://memorare.ai/)** (hosted). Self-hosted and enterprise options use the Next.js application with PM2/Caddy or your own stack — see `docs/deployment-self-hosted.md` in the application repository.
+> Production today is **<a href="https://memorare.ai/" target="_blank" rel="noopener noreferrer">memorare.ai</a>** (hosted). Self-hosted and enterprise options use the Next.js application with PM2/Caddy or your own stack — see `docs/deployment-self-hosted.md` in the application repository.
 
 memorare ai supports two common paths:
 
@@ -121,10 +121,10 @@ The full product on **memorare.ai** — recommended for teams that want to start
 
 Run the Next.js app on your infrastructure (see `docs/deployment-self-hosted.md` in the application repo).
 
-For the **macOS desktop app**, use the hosted download page — **[memorare.ai/download](https://memorare.ai/download)** — not a large embedded offline bundle.
+For the **macOS desktop app**, use the hosted download page — **<a href="https://memorare.ai/download" target="_blank" rel="noopener noreferrer">memorare.ai/download</a>** — not a large embedded offline bundle.
 
 > [!TIP]  
-> **To try memorare ai for free without deploying, visit [memorare.ai](https://memorare.ai/)** — full access in test mode on the Free tier.
+> **To try memorare ai for free without deploying, visit <a href="https://memorare.ai/" target="_blank" rel="noopener noreferrer">memorare.ai</a>** — full access in test mode on the Free tier.
 
 ---
 
@@ -132,7 +132,7 @@ For the **macOS desktop app**, use the hosted download page — **[memorare.ai/d
 
 <p align="center" style="color:#616a76;">
   <strong style="color:#0058cc;">Start building with memorare ai</strong><br />
-  <a href="https://memorare.ai/#pricing" style="color:#0058cc;">memorare.ai/#pricing</a>
+  <a href="https://memorare.ai/#pricing" target="_blank" style="color:#0058cc;" rel="noopener noreferrer">memorare.ai/#pricing</a>
 </p>
 
 <table align="center" cellpadding="14" cellspacing="0" style="border-collapse:collapse; max-width:980px; width:100%;">
@@ -172,41 +172,41 @@ For the **macOS desktop app**, use the hosted download page — **[memorare.ai/d
     </tr>
     <tr style="background:#f5f8ff;">
       <td align="center" style="border:1px solid #e5e7eb; padding:16px 12px;">
-        <a href="https://memorare.ai/" style="display:block;width:88%;max-width:190px;margin:0 auto;padding:13px 12px;border-radius:10px;color:#3b82f6;font-weight:600;font-size:15px;line-height:1;text-align:center;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;box-sizing:border-box;background:linear-gradient(180deg,#ffffff 0%,#eef4ff 100%);border:1px solid #dce8ff;">Try for free</a>
+        <a href="https://memorare.ai/" target="_blank" style="display:block;width:88%;max-width:190px;margin:0 auto;padding:13px 12px;border-radius:10px;color:#3b82f6;font-weight:600;font-size:15px;line-height:1;text-align:center;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;box-sizing:border-box;background:linear-gradient(180deg,#ffffff 0%,#eef4ff 100%);border:1px solid #dce8ff;" rel="noopener noreferrer">Try for free</a>
       </td>
       <td align="center" style="border:1px solid #e5e7eb; padding:16px 12px;">
-        <a href="https://memorare.ai/#pricing" style="display:block;width:88%;max-width:190px;margin:0 auto;padding:13px 12px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;line-height:1;text-align:center;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;box-sizing:border-box;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);border:0;">Upgrade plan</a>
+        <a href="https://memorare.ai/#pricing" target="_blank" style="display:block;width:88%;max-width:190px;margin:0 auto;padding:13px 12px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;line-height:1;text-align:center;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;box-sizing:border-box;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);border:0;" rel="noopener noreferrer">Upgrade plan</a>
       </td>
       <td align="center" style="border:1px solid #e5e7eb; padding:16px 12px;">
-        <a href="https://memorare.ai/#pricing" style="display:block;width:88%;max-width:190px;margin:0 auto;padding:13px 12px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;line-height:1;text-align:center;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;box-sizing:border-box;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);border:0;">Buy credits</a>
+        <a href="https://memorare.ai/#pricing" target="_blank" style="display:block;width:88%;max-width:190px;margin:0 auto;padding:13px 12px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;line-height:1;text-align:center;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;box-sizing:border-box;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);border:0;" rel="noopener noreferrer">Buy credits</a>
       </td>
       <td align="center" style="border:1px solid #e5e7eb; padding:16px 12px;">
-        <a href="https://memorare.ai/contact" style="display:block;width:88%;max-width:190px;margin:0 auto;padding:13px 12px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;line-height:1;text-align:center;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;box-sizing:border-box;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);border:0;">Contact us</a>
+        <a href="https://memorare.ai/contact" target="_blank" style="display:block;width:88%;max-width:190px;margin:0 auto;padding:13px 12px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;line-height:1;text-align:center;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;box-sizing:border-box;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);border:0;" rel="noopener noreferrer">Contact us</a>
       </td>
     </tr>
   </tbody>
 </table>
 
 <p align="center">
-  <a href="https://memorare.ai/#pricing" style="display:inline-block;margin:4px 6px;padding:13px 22px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);">View all pricing on platform</a>
+  <a href="https://memorare.ai/#pricing" target="_blank" style="display:inline-block;margin:4px 6px;padding:13px 22px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);" rel="noopener noreferrer">View all pricing on platform</a>
 </p>
 
 ---
 
 ## 👪 Community & contact
 
-Questions about pilots, enterprise, or partnerships — **[Contact](https://memorare.ai/contact)** or visit **[memorare.ai](https://memorare.ai/)**.
+Questions about pilots, enterprise, or partnerships — **<a href="https://memorare.ai/contact" target="_blank" rel="noopener noreferrer">Contact</a>** or visit **<a href="https://memorare.ai/" target="_blank" rel="noopener noreferrer">memorare.ai</a>**.
 
 ---
 
 <p align="center">
-  © 2026 <a href="https://memorare.ai/">memorare.ai</a> — 845 Third Avenue, 6th Fl, New York, NY 10022 — Made in U.S.A.<br />
-  <a href="https://memorare.ai/">Terms of Use</a> ·
-  <a href="https://memorare.ai/">Privacy Policy</a> ·
-  <a href="https://memorare.ai/">About</a> ·
-  <a href="https://memorare.ai/contact">Contact</a><br /><br />
-  <a href="https://memorare.ai/">Explore Our Platform</a> ·
-  <a href="https://memorare.ai/download">Desktop app</a> ·
-  <a href="https://memorare.ai/#pricing">Pricing &amp; plans</a> ·
+  © 2026 <a href="https://memorare.ai/" target="_blank" rel="noopener noreferrer">memorare.ai</a> — 845 Third Avenue, 6th Fl, New York, NY 10022 — Made in U.S.A.<br />
+  <a href="https://memorare.ai/" target="_blank" rel="noopener noreferrer">Terms of Use</a> ·
+  <a href="https://memorare.ai/" target="_blank" rel="noopener noreferrer">Privacy Policy</a> ·
+  <a href="https://memorare.ai/" target="_blank" rel="noopener noreferrer">About</a> ·
+  <a href="https://memorare.ai/contact" target="_blank" rel="noopener noreferrer">Contact</a><br /><br />
+  <a href="https://memorare.ai/" target="_blank" rel="noopener noreferrer">Explore Our Platform</a> ·
+  <a href="https://memorare.ai/download" target="_blank" rel="noopener noreferrer">Desktop app</a> ·
+  <a href="https://memorare.ai/#pricing" target="_blank" rel="noopener noreferrer">Pricing &amp; plans</a> ·
   <a href="#readme-top">Back to top ↑</a>
 </p>

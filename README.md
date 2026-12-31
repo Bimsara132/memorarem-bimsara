@@ -21,9 +21,8 @@
 <h1 align="center">AI-Native LMS and Agentic System</h1>
 
 <p align="center">
-  <a href="https://lms.memorare.ai/"><img src="https://img.shields.io/badge/Explore%20Our%20Platform-lms.memorare.ai-2ea44f?style=for-the-badge" alt="Explore Our Platform" /></a>
-  &nbsp;
-  <a href="https://lms.memorare.ai/#pricing"><img src="https://img.shields.io/badge/Pricing%20%26%20plans-Free%20%7C%20Subscribe%20%7C%20Credits-2563eb?style=for-the-badge" alt="Pricing and plans" /></a>
+  <a href="https://lms.memorare.ai/" style="display:inline-block;margin:4px 6px;padding:14px 22px;border-radius:7px;color:#fff;font-weight:600;font-size:14px;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(to right,#BACEFF,#0078FF);">Explore Our Platform</a>
+  <a href="https://lms.memorare.ai/#pricing" style="display:inline-block;margin:4px 6px;padding:14px 22px;border-radius:7px;color:#fff;font-weight:600;font-size:14px;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(90deg,#38A1E5,#7284FF);">Pricing &amp; plans</a>
 </p>
 
 > All-in-one in the new ed platform of the future. Secure, coordinated agents and apps for course creation, assessment, teaching, learning, and all kinds of operations.
@@ -161,25 +160,25 @@ npm run desktop:package:test   # macOS DMG (~6 MB)
       </td>
     </tr>
     <tr style="background:#f5f8ff;">
-      <td align="center" style="border:1px solid #e5e7eb; padding:14px;">
-        <a href="https://lms.memorare.ai/"><img src="https://img.shields.io/badge/Try%20for%20free-ffffff?style=flat-square&labelColor=10b981" alt="Try for free" /></a>
+      <td align="center" style="border:1px solid #e5e7eb; padding:16px;">
+        <a href="https://lms.memorare.ai/" style="display:inline-block;min-width:132px;padding:12px 18px;border-radius:7px;color:#fff;font-weight:600;font-size:14px;line-height:1.2;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(to right,#BACEFF,#0078FF);">Try for free</a>
       </td>
-      <td align="center" style="border:1px solid #e5e7eb; padding:14px;">
-        <a href="https://lms.memorare.ai/#pricing"><img src="https://img.shields.io/badge/Start%20plan-ffffff?style=flat-square&labelColor=0058cc" alt="Start plan" /></a>
+      <td align="center" style="border:1px solid #e5e7eb; padding:16px;">
+        <a href="https://lms.memorare.ai/#pricing" style="display:inline-block;min-width:132px;padding:12px 18px;border-radius:7px;color:#fff;font-weight:600;font-size:14px;line-height:1.2;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(to right,#BACEFF,#0078FF);">Start plan</a>
       </td>
-      <td align="center" style="border:1px solid #e5e7eb; padding:14px;">
-        <a href="https://lms.memorare.ai/#pricing"><img src="https://img.shields.io/badge/Buy%20credits-ffffff?style=flat-square&labelColor=0058cc" alt="Buy credits" /></a>
+      <td align="center" style="border:1px solid #e5e7eb; padding:16px;">
+        <a href="https://lms.memorare.ai/#pricing" style="display:inline-block;min-width:132px;padding:12px 18px;border-radius:7px;color:#fff;font-weight:600;font-size:14px;line-height:1.2;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(to right,#BACEFF,#0078FF);">Buy credits</a>
       </td>
-      <td align="center" style="border:1px solid #e5e7eb; padding:14px;">
-        <a href="https://memorare.ai/contact"><img src="https://img.shields.io/badge/Contact%20sales-ffffff?style=flat-square&labelColor=1f1f20" alt="Contact sales" /></a>
+      <td align="center" style="border:1px solid #e5e7eb; padding:16px;">
+        <a href="https://memorare.ai/contact" style="display:inline-block;min-width:132px;padding:11px 17px;border-radius:7px;color:#0078FF;font-weight:600;font-size:14px;line-height:1.2;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:#fff;border:1px solid #0078FF;">Contact sales</a>
       </td>
     </tr>
   </tbody>
 </table>
 
 <p align="center">
-  <a href="https://lms.memorare.ai/#pricing"><img src="https://img.shields.io/badge/View%20all%20pricing%20on%20platform-ffffff?style=for-the-badge&labelColor=0058cc" alt="View all pricing on platform" /></a>
-  <a href="https://lms.memorare.ai/#pricing"><img src="https://img.shields.io/badge/lms.memorare.ai-ffffff?style=for-the-badge&labelColor=38A1E5" alt="lms.memorare.ai pricing" /></a>
+  <a href="https://lms.memorare.ai/#pricing" style="display:inline-block;margin:4px 6px;padding:14px 22px;border-radius:7px;color:#fff;font-weight:600;font-size:14px;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(to right,#BACEFF,#0078FF);">View all pricing on platform</a>
+  <a href="https://lms.memorare.ai/#pricing" style="display:inline-block;margin:4px 6px;padding:14px 22px;border-radius:7px;color:#fff;font-weight:600;font-size:14px;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(90deg,#38A1E5,#7284FF);">lms.memorare.ai/#pricing</a>
 </p>
 
 ---

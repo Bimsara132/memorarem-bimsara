@@ -16,6 +16,9 @@
   <a href="https://lms.memorare.ai/#pricing" target="_blank">
     <img src="https://img.shields.io/badge/Pricing%20%26%20plans-view-6D8BFF?style=flat-square" alt="Pricing and plans" />
   </a>
+  <a href="https://lms.memorare.ai/download" target="_blank">
+    <img src="https://img.shields.io/badge/Desktop%20app-download-38A1E5?style=flat-square" alt="Desktop app download" />
+  </a>
 </p>
 
 <h1 align="center">AI-Native LMS and Agentic System</h1>
@@ -23,6 +26,7 @@
 <p align="center">
   <a href="https://lms.memorare.ai/" style="display:inline-block;margin:4px 6px;padding:13px 22px;border-radius:10px;color:#3b82f6;font-weight:600;font-size:15px;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(180deg,#ffffff 0%,#eef4ff 100%);border:1px solid #dce8ff;">Explore Our Platform</a>
   <a href="https://lms.memorare.ai/#pricing" style="display:inline-block;margin:4px 6px;padding:13px 22px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);">Pricing &amp; plans</a>
+  <a href="https://lms.memorare.ai/download" style="display:inline-block;margin:4px 6px;padding:13px 22px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);">Download desktop app</a>
 </p>
 
 > All-in-one in the new ed platform of the future. Secure, coordinated agents and apps for course creation, assessment, teaching, learning, and all kinds of operations.
@@ -60,6 +64,7 @@ Instead of agents that only know the public internet, memorare ai keeps **chat s
 - **📊 Analytics:** Learner analytics, agent analytics, mentors, engagement, and operational reports.
 - **👤 Profiles & paths:** Skills, credentials, pathways, and programs for learners and instructors.
 - **💳 Billing:** Subscriptions, credits, and usage — see **[Pricing & plans](https://lms.memorare.ai/#pricing)**.
+- **🖥️ Desktop app:** Lightweight macOS app (~6 MB) — same LMS as the browser. **[Download](https://lms.memorare.ai/download)**.
 
 memorare ai runs on **[Memorare Auth](https://auth.memorare.ai)** (Google and email) and connects to the broader **[memorare.ai](https://memorare.ai/)** ecosystem — Team, Twin, Ed, CRM, Open Canvas, and more.
 
@@ -83,12 +88,26 @@ You control where the app runs: **hosted SaaS** at lms.memorare.ai, **self-hoste
 
 ## Access memorare ai from anywhere
 
-The same platform and permissions apply whether you open a browser or the macOS shell.
+The same platform and permissions apply whether you open a browser or the macOS app.
 
 - **Web** — Full memorare ai at [lms.memorare.ai](https://lms.memorare.ai/): courses, agents, analytics, and billing.
-- **macOS app** — Lightweight Tauri web shell (~6 MB) that loads the live platform; always up to date with production.
 - **Learner portal** — Optional learner-facing host for your deployment.
-- **Desktop handoff** — Native macOS builds can complete Memorare Auth in the system browser and return to the app.
+
+### Memorare Desktop (macOS)
+
+Install memorare ai as a **desktop app** — the same LMS you use in the browser, in a focused window. The app loads **https://lms.memorare.ai** (internet required; not a fully offline bundle).
+
+| | |
+|---|---|
+| **Download** | **[lms.memorare.ai/download](https://lms.memorare.ai/download)** |
+| **Requires** | macOS 11 or newer |
+| **Install** | Open the DMG → drag **Memorare LMS** into **Applications** → eject the DMG |
+
+<p align="center">
+  <a href="https://lms.memorare.ai/download" style="display:inline-block;margin:8px 6px;padding:13px 28px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);">Download for macOS</a>
+</p>
+
+> **First launch:** macOS may warn on first open (ad-hoc signed build). Use **Control-click → Open**, or **Privacy & Security → Open Anyway**.
 
 ---
 
@@ -102,15 +121,11 @@ memorare ai supports two common paths:
 
 The full product on **lms.memorare.ai** — recommended for teams that want to start immediately. Includes course workspace, agents, analytics, subscriptions, and credits without operating your own servers.
 
-#### Self-hosted / macOS shell
+#### Self-hosted
 
-Run the Next.js app on your infrastructure, or ship the **macOS web shell** DMG for users who want a dedicated window:
+Run the Next.js app on your infrastructure (see `docs/deployment-self-hosted.md` in the application repo).
 
-```bash
-npm install && npm run dev
-npm run build && npm start
-npm run desktop:package:test   # macOS DMG (~6 MB)
-```
+For the **macOS desktop app**, use the hosted download page — **[lms.memorare.ai/download](https://lms.memorare.ai/download)** — not a large embedded offline bundle.
 
 > [!TIP]  
 > **To try memorare ai for free without deploying, visit [lms.memorare.ai](https://lms.memorare.ai/)** — full access in test mode on the Free tier.
@@ -195,6 +210,7 @@ Questions about pilots, enterprise, or partnerships — **[Contact](https://memo
   <a href="https://lms.memorare.ai/">About</a> ·
   <a href="https://memorare.ai/contact">Contact</a><br /><br />
   <a href="https://lms.memorare.ai/">Explore Our Platform</a> ·
+  <a href="https://lms.memorare.ai/download">Desktop app</a> ·
   <a href="https://lms.memorare.ai/#pricing">Pricing &amp; plans</a> ·
   <a href="#readme-top">Back to top ↑</a>
 </p>

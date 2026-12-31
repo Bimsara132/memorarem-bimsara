@@ -1,64 +1,66 @@
 <a name="readme-top"></a>
 
-<p align="center">
+<h2 align="center">
   <a href="https://lms.memorare.ai/">
-    <img src="images/memorare-logo-wordmark.png" alt="memorare.ai" width="55%" />
+    <img width="55%" src="images/memorare-logo-wordmark.png" alt="memorare LMS" />
   </a>
-</p>
+</h2>
 
 <p align="center">
   <a href="https://lms.memorare.ai/" target="_blank">
-    <img src="https://img.shields.io/badge/platform-lms.memorare.ai-blue" alt="Live platform" />
-  </a>
-  <a href="https://lms.memorare.ai/" target="_blank">
-    <img src="https://img.shields.io/badge/Explore-Our%20Platform-2ea44f" alt="Explore Our Platform" />
+    <img src="https://img.shields.io/badge/platform-lms.memorare.ai-2ea44f?style=flat-square" alt="Live platform" />
   </a>
   <a href="https://memorare.ai/" target="_blank">
-    <img src="https://img.shields.io/badge/website-memorare.ai-blue" alt="Website" />
+    <img src="https://img.shields.io/website?url=https://memorare.ai&up_message=memorare.ai&style=flat-square" alt="Website" />
+  </a>
+  <a href="https://lms.memorare.ai/#pricing" target="_blank">
+    <img src="https://img.shields.io/badge/pricing-view-blue?style=flat-square" alt="Pricing" />
   </a>
 </p>
 
 <p align="center">
-  <strong>Last updated:</strong> 31 December 2026
-</p>
-
-<p align="center">
-  <a href="#overview">Overview</a>
+  <a href="#how-it-works">How it works</a>
   ·
   <a href="#features">Features</a>
   ·
-  <a href="#desktop-app">Desktop app</a>
+  <a href="#access">Web &amp; desktop</a>
   ·
-  <a href="#screenshots">Screenshots</a>
+  <a href="#deployment">Deployment</a>
   ·
   <a href="#development">Development</a>
   ·
-  <a href="#pricing">Pricing</a>
-  ·
   <a href="#faq">FAQ</a>
-  ·
-  <a href="#get-started">Get started</a>
 </p>
+
+# memorare LMS — AI-native learning and campus agents
+
+> “Course creation, teaching, and assessment — with coordinated agents that know your materials, not just the public internet.”
+
+**[memorare LMS](https://lms.memorare.ai/)** is an all-in-one education platform: paths and catalogs for instructors, learning and analytics for learners, and **agentic tools inside courses** (chat, agents, memorare claw) on a single campus workspace.
+
+Sign-in is unified through **[Memorare Auth](https://auth.memorare.ai)** (Google and email). The hosted product at **lms.memorare.ai** is the source of truth; the macOS app is a lightweight native shell around that URL.
+
+> [!TIP]
+> **[Open the platform](https://lms.memorare.ai/)** — no install required. Use the desktop app when you want a dedicated window on macOS.
+
+![memorare LMS — Learning Hub with featured courses, course composer, and campus agents](.github/assets/memorare-lms-dashboard.jpg)
 
 ---
 
-<a id="overview"></a>
+<a id="how-it-works"></a>
 
-## AI-Native LMS and Agentic System
+## How it works
 
-All-in-one education platform: secure, coordinated agents and apps for course creation, assessment, teaching, learning, and campus operations.
+memorare LMS connects **instructional workflows** (authoring, scheduling, assessment) with **AI agents** grounded in course context. Instructors build and deliver content; learners progress through paths; agents answer and assist using materials tied to each course — not a disconnected generic chatbot.
 
-**Production:** **[lms.memorare.ai](https://lms.memorare.ai/)** · **[Pricing](https://lms.memorare.ai/#pricing)**
+Compared to bolting a chat UI onto a legacy LMS, agents, tools, and operations share one session model, one sign-in, and one place to manage courses and analytics.
 
-| | |
-|---|---|
-| **Web app** | Next.js LMS hosted at `https://lms.memorare.ai` |
-| **Sign-in** | Memorare Auth (`auth.memorare.ai`) — Google and email |
-| **Desktop (macOS)** | Tauri web shell (~6 MB DMG) — same URL in a native window |
-| **Updated** | 31 December 2026 |
-
-> [!TIP]
-> Use the live site for the latest UI. The macOS app loads that URL; you do not need a separate offline bundle.
+| Layer | Role |
+| ----- | ---- |
+| **Learning hub** | Discovery, enrollment, learner home |
+| **Course workspace** | Content, agents, chat, assessments |
+| **Instructor console** | Catalog, analytics, configuration |
+| **Auth** | Memorare Auth SSO → `lms.memorare.ai` |
 
 ---
 
@@ -66,50 +68,75 @@ All-in-one education platform: secure, coordinated agents and apps for course cr
 
 ## Features
 
-**Course creation**  
-Build paths, catalogs, and instructor workflows.
+- **📚 Course creation** — Paths, catalogs, composers, and instructor tooling.
+- **🎓 Teach & assess** — Delivery, quizzes, and learner progress in one system.
+- **🤖 Campus agents** — Course-grounded agents; explore agents, chat, and tools without leaving the LMS.
+- **🦞 Agentic workflows** — memorare claw and related flows for AI-assisted campus operations.
+- **📊 Analytics** — Learner and agent analytics for instructional and operational insight.
+- **🔐 Secure access** — Memorare Auth; instructor vs learner portals.
 
-**Teach and assess**  
-Teaching, learning, analytics, and assessments in one workspace.
-
-**Agentic system**  
-Campus agents, chat, and tools inside courses.
-
-**Secure operations**  
-Instructor and learner portals with Memorare Auth SSO.
-
-[Explore Our Platform](https://lms.memorare.ai/) · [Pricing](https://lms.memorare.ai/#pricing)
+[Explore the platform](https://lms.memorare.ai/) · [Pricing](https://lms.memorare.ai/#pricing)
 
 ---
 
-<a id="desktop-app"></a>
+<a id="access"></a>
 
-## Desktop app (macOS)
+## Access memorare from anywhere
 
-Small installer that opens **https://lms.memorare.ai** — not a 400 MB embedded copy of the site.
+Use the same account and the same production URL whether you are in a browser or the macOS app.
 
-| Item | Detail |
-|------|--------|
-| **Format** | Universal DMG / ZIP (Apple Silicon + Intel) |
-| **Size** | ~6–15 MB (web shell) |
+| Surface | What you get |
+| -------- | ------------- |
+| **Web** | Full LMS at [lms.memorare.ai](https://lms.memorare.ai/) |
+| **macOS app** | Tauri web shell (~6 MB) — opens the live site in a native window |
+| **Learner portal** | Learner-facing host (when configured for your deployment) |
+
+### macOS desktop
+
+The installer is a **web shell**, not a 400 MB offline bundle. Updates to the LMS appear as soon as production is deployed.
+
+| | |
+|---|---|
 | **Requires** | macOS 11+, internet |
-| **Build** | `npm run desktop:package:test` (from the main LMS repo) |
+| **Size** | ~6–15 MB (universal DMG) |
+| **Share** | `Memorare-LMS-web-shell-universal-0.1.0.dmg` |
 
-First launch may show a Gatekeeper warning (ad-hoc signing for testing). Use **Control-click → Open** or clear quarantine if needed:
+First open may require **Control-click → Open** (ad-hoc signing for testing). If macOS reports quarantine:
 
 ```bash
 xattr -dr com.apple.quarantine "/Applications/Memorare LMS.app"
 ```
 
-Share **`Memorare-LMS-web-shell-universal-0.1.0.dmg`**, not older large DMGs that bundled Node and a full standalone server.
-
 ---
 
-<a id="screenshots"></a>
+<a id="deployment"></a>
 
-## Screenshots
+## Deployment modes
 
-![memorare LMS — Learning Hub with featured courses, course composer, and campus agents](.github/assets/memorare-lms-dashboard.jpg)
+### Hosted (recommended)
+
+**[lms.memorare.ai](https://lms.memorare.ai/)** — managed production; sign in and start building. Subscription and credits are handled on-platform.
+
+### Self-hosted / development
+
+The full application is a **Next.js** stack (React 19) with optional **Tauri 2** desktop packaging. Typical production layout: `npm run build`, process manager (e.g. PM2), reverse proxy (e.g. Caddy) to your domain.
+
+```bash
+npm install
+npm run dev              # http://localhost:3000
+npm run build && npm start
+```
+
+Desktop web shell (from the application repo):
+
+```bash
+npm run desktop:prepare:shell
+npm run desktop:package:test
+```
+
+### Enterprise
+
+Perpetual license, on-premise or private cloud, air-gapped options — [contact memorare](https://lms.memorare.ai/).
 
 ---
 
@@ -117,76 +144,16 @@ Share **`Memorare-LMS-web-shell-universal-0.1.0.dmg`**, not older large DMGs tha
 
 ## Development
 
-Main application stack (private / local workspace): **Next.js 16**, React 19, Tauri 2 for desktop.
+| Goal | Start here |
+| ---- | ---------- |
+| Run locally | `npm run dev` |
+| Production build | `npm run build` → `npm start` |
+| macOS DMG | `npm run desktop:package:test` |
+| Live product | [lms.memorare.ai](https://lms.memorare.ai/) |
 
-```bash
-npm install
-npm run dev          # http://localhost:3000
-npm run build && npm start   # production server (e.g. PM2 on lms.memorare.ai)
-```
+### This repository
 
-Desktop web shell:
-
-```bash
-npm run desktop:prepare:shell
-npm run desktop:package:test
-```
-
-Production deploy serves behind Caddy/nginx at **lms.memorare.ai** (see `ecosystem.config.cjs` in the app repo).
-
-### This GitHub repository
-
-Public **README, branding, and screenshot assets** for Memorare LMS (`memorarem-bimsara`). The full Next.js application source is maintained separately and deployed to **lms.memorare.ai**.
-
----
-
-<a id="pricing"></a>
-
-## Pricing
-
-Start building with memorare ai
-
-### Free
-
-Get started and explore the platform.
-
-- [Try for free](https://lms.memorare.ai/)
-- Full access in test mode
-
-### Subscription
-
-Build more every month with recurring tokens.
-
-**$9.95 USD / month** — [Start with this Plan](https://lms.memorare.ai/#pricing)
-
-- 50 users
-- 1 GB data storage
-- 300,000 tokens every month
-- Cancel your monthly subscription at any time
-
-### Enterprise
-
-Own the entire platform
-
-[Contact us](https://lms.memorare.ai/)
-
-- Full source under a perpetual license
-- Deploy on-premise, in your cloud, or air-gapped
-- Run any LLM
-- Pilot then scale into your system
-
-### Buy credits
-
-| Amount | Label |
-|--------|--------|
-| $5 | Trying it out |
-| $20 | Recommended |
-| $100 | Best value |
-| Other | Custom amount |
-
-Credits apply on [lms.memorare.ai](https://lms.memorare.ai/#pricing).
-
-[Terms of Use](https://lms.memorare.ai/) · [Privacy Policy](https://lms.memorare.ai/)
+**[memorarem-bimsara](https://github.com/Bimsara132/memorarem-bimsara)** — public README, branding (`images/`), and screenshot assets for memorare LMS. The main Next.js application is maintained and deployed separately to **lms.memorare.ai**.
 
 ---
 
@@ -194,38 +161,31 @@ Credits apply on [lms.memorare.ai](https://lms.memorare.ai/#pricing).
 
 ## FAQ
 
-### What is memorare LMS?
+**What is memorare LMS?**  
+An AI-native LMS and agentic system for creation, assessment, teaching, learning, and campus operations.
 
-An AI-native LMS and agentic system for course creation, assessment, teaching, learning, and operations — live at **lms.memorare.ai**.
+**How do I sign in?**  
+Google or email via Memorare Auth at **https://lms.memorare.ai**. OAuth must use the production origin (not loopback).
 
-### How do I sign in?
+**What is the macOS app?**  
+A small Tauri window that loads the same URL as the website.
 
-Use Google or email via Memorare Auth. Sign-in must start from **https://lms.memorare.ai** (or the macOS app, which loads that URL).
-
-### What is the macOS app?
-
-A lightweight Tauri shell around the production site (~6 MB). Updates to the LMS appear as soon as production is deployed.
-
-### How does pricing work?
-
-Start free to explore, subscribe for monthly capacity, or contact us for enterprise deployment.
+**How does pricing work?**  
+[Free exploration](https://lms.memorare.ai/), monthly subscription from **$9.95 USD**, enterprise and credit packs on the pricing page.
 
 ---
 
-<a id="get-started"></a>
-
 ## Get started
 
-**[Explore Our Platform](https://lms.memorare.ai/)**
+**[Explore Our Platform →](https://lms.memorare.ai/)**
 
 ---
 
 <p align="center">
-  © 2026 <a href="https://memorare.ai/">memorare.ai</a> — 845 Third Avenue, 6th Fl, New York, NY 10022 — Made in U.S.A.<br />
-  <a href="https://lms.memorare.ai/">Terms of Use</a> ·
-  <a href="https://lms.memorare.ai/">Privacy Policy</a> ·
-  <a href="https://lms.memorare.ai/">About</a> ·
-  <a href="https://lms.memorare.ai/">Contact</a><br /><br />
-  <a href="https://lms.memorare.ai/">Explore Our Platform</a> ·
+  <sub>README layout inspired by leading open AI platform docs · Last updated 31 December 2026</sub><br /><br />
+  © 2026 <a href="https://memorare.ai/">memorare.ai</a> — 845 Third Avenue, 6th Fl, New York, NY 10022<br />
+  <a href="https://lms.memorare.ai/">Terms</a> ·
+  <a href="https://lms.memorare.ai/">Privacy</a> ·
+  <a href="https://lms.memorare.ai/">Contact</a> ·
   <a href="#readme-top">Back to top ↑</a>
 </p>

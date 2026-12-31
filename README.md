@@ -103,10 +103,6 @@ Install memorare ai as a **desktop app** — the same LMS you use in the browser
 | **Requires** | macOS 11 or newer |
 | **Install** | Open the DMG → drag **Memorare LMS** into **Applications** → eject the DMG |
 
-<p align="center">
-  <a href="https://lms.memorare.ai/download" style="display:inline-block;margin:8px 6px;padding:13px 28px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);">Download for macOS</a>
-</p>
-
 > **First launch:** macOS may warn on first open (ad-hoc signed build). Use **Control-click → Open**, or **Privacy & Security → Open Anyway**.
 
 ---

@@ -129,8 +129,6 @@ Own the entire platform
 
 Questions about pilots, enterprise, or partnerships — **[Contact](https://memorare.ai/contact)** or visit **[memorare.ai](https://memorare.ai/)**.
 
-This repository (**[memorarem-bimsara](https://github.com/Bimsara132/memorarem-bimsara)**) hosts the public README, **images/memorare-logo-wordmark.png**, **images/memorareailogo.png**, and **.github/assets/memorare-lms-dashboard.png**.
-
 ---
 
 <p align="center">

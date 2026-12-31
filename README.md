@@ -36,9 +36,9 @@
 
 ---
 
-## Overview
+<a id="overview"></a>
 
-# AI-Native LMS and Agentic System
+## AI-Native LMS and Agentic System
 
 All-in-one in the new ed platform of the future. Secure, coordinated agents and apps for course creation, assessment, teaching, learning, and all kinds of operations.
 
@@ -48,6 +48,8 @@ All-in-one in the new ed platform of the future. Secure, coordinated agents and 
 > Live product: **[lms.memorare.ai](https://lms.memorare.ai/)**
 
 ---
+
+<a id="features"></a>
 
 ## Features
 
@@ -67,11 +69,15 @@ All-in-one institutional LMS
 
 ---
 
+<a id="screenshots"></a>
+
 ## Screenshots
 
 ![memorare LMS — Learning Hub with featured courses, course composer, and campus agents](.github/assets/memorare-lms-dashboard.jpg)
 
 ---
+
+<a id="whats-included"></a>
 
 ## What's Included
 
@@ -96,6 +102,8 @@ Grounded in your course materials. Suggested review of Week 3 readings before th
 Support teaching, learning, and institutional operations from one coordinated LMS.
 
 ---
+
+<a id="pricing"></a>
 
 ## Pricing
 
@@ -145,6 +153,8 @@ You will receive credits based on your purchase (example at $20 tier: **1,212,12
 
 ---
 
+<a id="faq"></a>
+
 ## FAQ
 
 ### What is memorare LMS?
@@ -164,6 +174,8 @@ Yes. Connect learning data to agents for recruiting, retention, mentoring, and s
 Start free to explore, or upgrade for recurring capacity. Contact us for institution-specific deployments.
 
 ---
+
+<a id="get-started"></a>
 
 ## Get started
 

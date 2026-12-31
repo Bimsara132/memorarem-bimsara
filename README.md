@@ -121,13 +121,13 @@ Own the entire platform
 - Run any LLM
 - Start with a pilot, then scale up into your system
 
-[Contact us](https://lms.memorare.ai/) · [Pricing](https://lms.memorare.ai/#pricing)
+[Contact us](https://memorare.ai/contact) · [Pricing](https://lms.memorare.ai/#pricing)
 
 ---
 
 ## 👪 Community & contact
 
-Questions about pilots, enterprise, or partnerships — **[Contact](https://lms.memorare.ai/)** via the live platform or **[memorare.ai](https://memorare.ai/)**.
+Questions about pilots, enterprise, or partnerships — **[Contact](https://memorare.ai/contact)** or visit **[memorare.ai](https://memorare.ai/)**.
 
 This repository (**[memorarem-bimsara](https://github.com/Bimsara132/memorarem-bimsara)**) hosts the public README, **images/memorare-logo-wordmark.png**, **images/memorareailogo.png**, and **.github/assets/memorare-lms-dashboard.png**.
 
@@ -138,7 +138,7 @@ This repository (**[memorarem-bimsara](https://github.com/Bimsara132/memorarem-b
   <a href="https://lms.memorare.ai/">Terms of Use</a> ·
   <a href="https://lms.memorare.ai/">Privacy Policy</a> ·
   <a href="https://lms.memorare.ai/">About</a> ·
-  <a href="https://lms.memorare.ai/">Contact</a><br /><br />
+  <a href="https://memorare.ai/contact">Contact</a><br /><br />
   <a href="https://lms.memorare.ai/">Explore Our Platform</a> ·
   <a href="#readme-top">Back to top ↑</a>
 </p>

@@ -66,7 +66,7 @@ Instead of agents that only know the public internet, memorare ai keeps **chat s
 - **💳 Billing:** Subscriptions, credits, and usage — see **[Pricing & plans](https://memorare.ai/#pricing)**.
 - **🖥️ Desktop app:** Lightweight macOS app (~6 MB) — same LMS as the browser. **[Download](https://memorare.ai/download)**.
 
-memorare ai runs on **[Memorare Auth](https://auth.memorare.ai)** (Google and email) and connects to the broader **[memorare.ai](https://memorare.ai/)** ecosystem — Team, Twin, Ed, CRM, Open Canvas, and more.
+memorare ai runs on **Memorare Auth** (Google and email) and connects to the broader **[memorare.ai](https://memorare.ai/)** ecosystem — Team, Twin, Ed, CRM, Open Canvas, and more.
 
 Learn more on **[memorare.ai](https://memorare.ai/)**, **[Explore Our Platform](https://memorare.ai/)**, and **[Pricing & plans](https://memorare.ai/#pricing)**.
 

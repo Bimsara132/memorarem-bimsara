@@ -33,7 +33,7 @@ Beyond traditional LMS modules, memorare ai coordinates **Chat**, **Agents**, an
 > open https://lms.memorare.ai/
 > ```
 
-![memorare ai — Learning Hub with featured courses, course composer, and campus agents](.github/assets/memorare-lms-dashboard.jpg)
+![memorare ai — Learning Hub with featured courses, course composer, and campus agents](.github/assets/memorare-lms-dashboard.png)
 
 ---
 
@@ -149,7 +149,7 @@ Support teaching, learning, and institutional operations from one coordinated sy
 
 Questions about pilots, enterprise, or partnerships — **[Contact](https://lms.memorare.ai/)** via the live platform or **[memorare.ai](https://memorare.ai/)**.
 
-This repository (**[memorarem-bimsara](https://github.com/Bimsara132/memorarem-bimsara)**) hosts the public README, **images/memorare-logo-wordmark.png**, **images/memorareailogo.png**, and **.github/assets/memorare-lms-dashboard.jpg**.
+This repository (**[memorarem-bimsara](https://github.com/Bimsara132/memorarem-bimsara)**) hosts the public README, **images/memorare-logo-wordmark.png**, **images/memorareailogo.png**, and **.github/assets/memorare-lms-dashboard.png**.
 
 ---
 

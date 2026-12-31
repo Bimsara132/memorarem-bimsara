@@ -21,8 +21,8 @@
 <h1 align="center">AI-Native LMS and Agentic System</h1>
 
 <p align="center">
-  <a href="https://lms.memorare.ai/" style="display:inline-block;margin:4px 6px;padding:14px 22px;border-radius:7px;color:#fff;font-weight:600;font-size:14px;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(to right,#BACEFF,#0078FF);">Explore Our Platform</a>
-  <a href="https://lms.memorare.ai/#pricing" style="display:inline-block;margin:4px 6px;padding:14px 22px;border-radius:7px;color:#fff;font-weight:600;font-size:14px;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(90deg,#38A1E5,#7284FF);">Pricing &amp; plans</a>
+  <a href="https://lms.memorare.ai/" style="display:inline-block;margin:4px 6px;padding:13px 22px;border-radius:10px;color:#3b82f6;font-weight:600;font-size:15px;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(180deg,#ffffff 0%,#eef4ff 100%);border:1px solid #dce8ff;">Explore Our Platform</a>
+  <a href="https://lms.memorare.ai/#pricing" style="display:inline-block;margin:4px 6px;padding:13px 22px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);">Pricing &amp; plans</a>
 </p>
 
 > All-in-one in the new ed platform of the future. Secure, coordinated agents and apps for course creation, assessment, teaching, learning, and all kinds of operations.
@@ -160,25 +160,24 @@ npm run desktop:package:test   # macOS DMG (~6 MB)
       </td>
     </tr>
     <tr style="background:#f5f8ff;">
-      <td align="center" style="border:1px solid #e5e7eb; padding:16px;">
-        <a href="https://lms.memorare.ai/" style="display:inline-block;min-width:132px;padding:12px 18px;border-radius:7px;color:#fff;font-weight:600;font-size:14px;line-height:1.2;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(to right,#BACEFF,#0078FF);">Try for free</a>
+      <td align="center" style="border:1px solid #e5e7eb; padding:16px 12px;">
+        <a href="https://lms.memorare.ai/" style="display:block;width:88%;max-width:190px;margin:0 auto;padding:13px 12px;border-radius:10px;color:#3b82f6;font-weight:600;font-size:15px;line-height:1;text-align:center;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;box-sizing:border-box;background:linear-gradient(180deg,#ffffff 0%,#eef4ff 100%);border:1px solid #dce8ff;">Try for free</a>
       </td>
-      <td align="center" style="border:1px solid #e5e7eb; padding:16px;">
-        <a href="https://lms.memorare.ai/#pricing" style="display:inline-block;min-width:132px;padding:12px 18px;border-radius:7px;color:#fff;font-weight:600;font-size:14px;line-height:1.2;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(to right,#BACEFF,#0078FF);">Start plan</a>
+      <td align="center" style="border:1px solid #e5e7eb; padding:16px 12px;">
+        <a href="https://lms.memorare.ai/#pricing" style="display:block;width:88%;max-width:190px;margin:0 auto;padding:13px 12px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;line-height:1;text-align:center;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;box-sizing:border-box;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);border:0;">Upgrade plan</a>
       </td>
-      <td align="center" style="border:1px solid #e5e7eb; padding:16px;">
-        <a href="https://lms.memorare.ai/#pricing" style="display:inline-block;min-width:132px;padding:12px 18px;border-radius:7px;color:#fff;font-weight:600;font-size:14px;line-height:1.2;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(to right,#BACEFF,#0078FF);">Buy credits</a>
+      <td align="center" style="border:1px solid #e5e7eb; padding:16px 12px;">
+        <a href="https://lms.memorare.ai/#pricing" style="display:block;width:88%;max-width:190px;margin:0 auto;padding:13px 12px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;line-height:1;text-align:center;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;box-sizing:border-box;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);border:0;">Buy credits</a>
       </td>
-      <td align="center" style="border:1px solid #e5e7eb; padding:16px;">
-        <a href="https://memorare.ai/contact" style="display:inline-block;min-width:132px;padding:11px 17px;border-radius:7px;color:#0078FF;font-weight:600;font-size:14px;line-height:1.2;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:#fff;border:1px solid #0078FF;">Contact sales</a>
+      <td align="center" style="border:1px solid #e5e7eb; padding:16px 12px;">
+        <a href="https://memorare.ai/contact" style="display:block;width:88%;max-width:190px;margin:0 auto;padding:13px 12px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;line-height:1;text-align:center;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;box-sizing:border-box;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);border:0;">Contact us</a>
       </td>
     </tr>
   </tbody>
 </table>
 
 <p align="center">
-  <a href="https://lms.memorare.ai/#pricing" style="display:inline-block;margin:4px 6px;padding:14px 22px;border-radius:7px;color:#fff;font-weight:600;font-size:14px;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(to right,#BACEFF,#0078FF);">View all pricing on platform</a>
-  <a href="https://lms.memorare.ai/#pricing" style="display:inline-block;margin:4px 6px;padding:14px 22px;border-radius:7px;color:#fff;font-weight:600;font-size:14px;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(90deg,#38A1E5,#7284FF);">lms.memorare.ai/#pricing</a>
+  <a href="https://lms.memorare.ai/#pricing" style="display:inline-block;margin:4px 6px;padding:13px 22px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);">View all pricing on platform</a>
 </p>
 
 ---

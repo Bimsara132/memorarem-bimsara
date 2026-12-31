@@ -72,7 +72,7 @@ Campus data and access need a single, trusted front door. memorare ai uses **Mem
 
 Instructor and learner experiences use **role-aware** navigation; optional **learner portal** hostnames support split learner-facing deployments while keeping the same agent and course logic on the backend.
 
-You control how you start: **Free** exploration on lms.memorare.ai, **Subscription** for monthly capacity, **Enterprise** on-premise or air-gapped, or **self-hosted** Next.js on your own infrastructure.
+You control where the app runs: **hosted SaaS** at lms.memorare.ai, **self-hosted** Next.js behind your reverse proxy, or **enterprise** on-premise and air-gapped pilots.
 
 ---
 
@@ -112,44 +112,18 @@ npm run desktop:package:test   # macOS DMG (~6 MB)
 
 ---
 
-## 💳 Plans
+## 🏢 memorare ai for Enterprise
 
-Start building with **memorare ai** on **[lms.memorare.ai](https://lms.memorare.ai/#pricing)**.
+memorare ai is built for individual educators through entire institutions:
 
-#### Free
+- **📦 Full source** under a perpetual license — deploy on-premise, in your cloud, or air-gapped.
+- **🧠 Any LLM** — Run the models your policy allows; start with a pilot, then scale campus-wide.
+- **🔐 Memorare Auth** — Centralized sign-in with Google and email; production-grade OAuth on your domain.
+- **📊 Analytics** — Learner, mentor, and agent analytics for adoption and outcomes.
+- **🤖 Agents on LMS data** — Connect learning data to recruiting, retention, mentoring, and support.
+- **🛠️ Operations included** — Teaching, learning, and institutional workflows in one coordinated system.
 
-Get started and explore the platform.
-
-- [Try for free](https://lms.memorare.ai/)
-- Full access in test mode
-
-#### Subscription
-
-Build more every month with recurring tokens.
-
-**$9.95 USD / month** — [Start with this Plan](https://lms.memorare.ai/#pricing)
-
-- 50 users
-- 1 GB data storage
-- 300,000 tokens every month
-- Cancel your monthly subscription at any time
-
-#### Enterprise
-
-Own the entire platform — for institutions that need full control.
-
-[Contact us](https://lms.memorare.ai/)
-
-- Full source under a perpetual license
-- Deploy on-premise, in your cloud, or air-gapped
-- Run any LLM
-- Start with a pilot, then scale up into your system
-
-#### Buy credits
-
-One-time credit packs on-platform — **$5** (trying it out), **$20** (recommended), **$100** (best value), or a custom amount.
-
-[Terms of Use](https://lms.memorare.ai/) · [Privacy Policy](https://lms.memorare.ai/)
+For plan details, see **[pricing on lms.memorare.ai](https://lms.memorare.ai/#pricing)**.
 
 ---
 
@@ -175,7 +149,7 @@ Support teaching, learning, and institutional operations from one coordinated sy
 
 ## 👪 Community & contact
 
-Questions about **Free**, **Subscription**, **Enterprise**, or partnerships — **[Contact](https://lms.memorare.ai/)** via the live platform or **[memorare.ai](https://memorare.ai/)**.
+Questions about pilots, enterprise, or partnerships — **[Contact](https://lms.memorare.ai/)** via the live platform or **[memorare.ai](https://memorare.ai/)**.
 
 This repository (**[memorarem-bimsara](https://github.com/Bimsara132/memorarem-bimsara)**) hosts the public README, **images/memorare-logo-wordmark.png**, **images/memorareailogo.png**, and **.github/assets/memorare-lms-dashboard.jpg**.
 
